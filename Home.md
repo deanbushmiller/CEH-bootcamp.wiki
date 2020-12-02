@@ -1,5 +1,5 @@
 Welcome to the CEH-bootcamp wiki!
-Class setup
+Class setup /p
 If you are a novice: please consider spending money on a prebuilt lab setup. I will cover how and why at the beginning of the first meeting.
 We will NOT do labs in class - the class is only 8 hours.
 I will point out certain features of tools that are critical to your exam success. If you install them before class you will be ready for your post class / exam preparation process.
