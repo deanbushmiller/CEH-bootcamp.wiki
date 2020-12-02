@@ -24,6 +24,5 @@ Lab Setup = pro =  3-8 hours / novice = 5-15 hours</p><p>
     Vulnerable by design</p><p>
     Metaspoitable 3 Win, Metaspoitable 3 Nix & Webgoat</p><p>
     IP 10.30, 10.31, 10.33</p><p>
-    Vulnerable by design</p><p>
 
 Mindmaps for class download (links-soon)</p><p>
