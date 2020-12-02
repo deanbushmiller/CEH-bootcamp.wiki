@@ -5,15 +5,16 @@ Since the O' platform doesn't enable remote viewing of your screen - I can not/w
 We will NOT do labs in class - the class is only 8 hours. I will point out certain features of tools that are critical to your exam success. If you install the tools before class you will be ready for your post class / exam preparation process.</p>
 Plan to spend 30 hours on labs. </p><p>
 Suggested lab setup mostly free.</p><p>
-<b>Do not steal/hack/crack software, you can find valid free versions of almost everything</p><p>
-I have seen cracked software with malware embedded. You have been warned.</b></p><p>
+</b>Do not steal/hack/crack software, you can find valid free versions of almost everything</p><p>
+I have seen cracked software with malware embedded. You have been warned.<b></p><p>
 If you are going to do this as a job you will need these tools:</p><p>
 Lab Setup = pro =  3-8 hours / novice = 5-15 hours</p><p>
   VMware- get a trial for PRO https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html</p><p>
    or  https://www.vmware.com/products/fusion.html</p><p>
   I set the below IP scheme because it helps you support your own lab </p><p>
    document your lab setup or you will be in a bad place </p><p>
-  Attackers: DO NOT ATTACK THESE</p><p>
+These are all the virtual machines you will setup for your lab</p><p> 
+Attackers: DO NOT ATTACK THESE</p><p>
     parrot or KALI (choose one)</p><p>
       IP 10.0.0.1 (omit 0.0 from now on)</p><p>
     Build Win10 for install of tools (links-soon)</p><p>
