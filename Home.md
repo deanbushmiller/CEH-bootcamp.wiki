@@ -1,9 +1,11 @@
 Welcome to the CEH-bootcamp wiki!</p>
-Class setup </p>
-If you are a novice: please consider spending money on a prebuilt lab setup. I will cover how and why at the beginning of the first meeting.</p>
+Class setup </p><p>
+If you are a novice: please consider spending money on a prebuilt lab setup. I will cover how and why at the beginning of the first meeting.</p><p>
 We will NOT do labs in class - the class is only 8 hours. I will point out certain features of tools that are critical to your exam success. If you install them before class you will be ready for your post class / exam preparation process.</p>
 Plan to spend 30 hours on labs. </p><p>
 Suggested lab setup mostly free.</p><p>
+<b>Do not steal/hack/crack software, you can find valid free versions of almost everything</p><p>
+I have seen cracked software with malware embedded. You have been warned.</b></p><p>
 If you are going to do this as a job you will need these tools:</p><p>
 Lab Setup = pro =  3-8 hours / novice = 5-15 hours</p><p>
   VMware- get a trial for PRO https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html</p><p>
