@@ -1,7 +1,8 @@
 Welcome to the CEH-bootcamp wiki!</p>
 Class setup </p><p>
 If you are a novice: please consider spending money on a prebuilt lab setup. I will cover how and why at the beginning of the first meeting.</p><p>
-We will NOT do labs in class - the class is only 8 hours. I will point out certain features of tools that are critical to your exam success. If you install them before class you will be ready for your post class / exam preparation process.</p>
+Since the O' platform doesn't enable remote viewing of your screen - I can not/will not troubleshoot your setup.</p><p>
+We will NOT do labs in class - the class is only 8 hours. I will point out certain features of tools that are critical to your exam success. If you install the tools before class you will be ready for your post class / exam preparation process.</p>
 Plan to spend 30 hours on labs. </p><p>
 Suggested lab setup mostly free.</p><p>
 <b>Do not steal/hack/crack software, you can find valid free versions of almost everything</p><p>
