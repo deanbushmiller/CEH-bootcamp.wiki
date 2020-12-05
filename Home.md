@@ -2,13 +2,15 @@ Welcome to the CEH-bootcamp wiki!</p>
 Class setup </p><p>
 If you are a novice: please consider spending money on a prebuilt lab setup. I will cover how and why at the beginning of the first meeting.</p><p>
 Since the O' platform doesn't enable remote viewing of your screen - I can not/will not troubleshoot your setup.</p><p>
-We will NOT do labs in class - the class is only 8 hours. I will point out certain features of tools that are critical to your exam success. If you install the tools before class you will be ready for your post class / exam preparation process.</p>
+The class is only 8 hours. I will point out certain features of tools that are critical to your exam success. If you install the tools before class you will be ready for your post class / exam preparation process.</p>
 Plan to spend 30 hours on labs. </p><p>
 Suggested lab setup mostly free.</p><p>
 <b>Do not steal/hack/crack software, you can find valid free versions of almost everything</p><p>
 I have seen cracked software with malware embedded. You have been warned.</b></p><p>
+<br>
 If you are going to do this as a job you will need these tools:</p><p>
 </p><p>See the Fastlab only if you are well versed in AWS https://github.com/deanbushmiller/CEH-bootcamp/wiki/FAST-LAB-AWS
+<br>
 Lab Setup = pro =  3-8 hours / novice = 5-15 hours</p><p>
   VMware- get a trial for PRO https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html</p><p>
    or  https://www.vmware.com/products/fusion.html</p><p>
