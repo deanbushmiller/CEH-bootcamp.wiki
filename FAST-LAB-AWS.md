@@ -9,6 +9,7 @@ Fastest lab that you own
 <br>set of network rules that allows Attackers out, keeps Victims in, & keeps the world out of your lab
 <br>single PKI key used for all
 <br>Build base lab images:
+<br>If you choose small instances things will go slooooowaaah & cheap
 <br>Subscribe to Kali instance
 <br>https://aws.amazon.com/marketplace/server/procurement?productId=804fcc46-63fc-4eb6-85a1-50e66d6c7215
 <br> Make sure you have 40-80GB of storage - default is 8GB
