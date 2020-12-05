@@ -8,6 +8,7 @@ Suggested lab setup mostly free.</p><p>
 <b>Do not steal/hack/crack software, you can find valid free versions of almost everything</p><p>
 I have seen cracked software with malware embedded. You have been warned.</b></p><p>
 If you are going to do this as a job you will need these tools:</p><p>
+</p><p>See the Fastlab only if you are well versed in AWS https://github.com/deanbushmiller/CEH-bootcamp/wiki/FAST-LAB-AWS
 Lab Setup = pro =  3-8 hours / novice = 5-15 hours</p><p>
   VMware- get a trial for PRO https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html</p><p>
    or  https://www.vmware.com/products/fusion.html</p><p>
