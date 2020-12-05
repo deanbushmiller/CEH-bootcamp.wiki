@@ -11,6 +11,7 @@ Fastest lab that you own
 <br>Build base lab images:
 <br>Subscribe to Kali instance
 <br>https://aws.amazon.com/marketplace/server/procurement?productId=804fcc46-63fc-4eb6-85a1-50e66d6c7215
+<br> Make sure you have 40-80GB of storage - default is 8GB
 <br>READ this https://www.kali.org/docs/cloud/aws/
 <br>Subscribe to instances use AWS marketplace for as much as possible
 <br>See Bootcamp mindmap for list of images
