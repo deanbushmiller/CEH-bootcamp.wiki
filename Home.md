@@ -1,6 +1,9 @@
 Welcome to the CEH-bootcamp wiki!</p>
 Class setup </p><p>
-If you are a novice: please consider spending money on a prebuilt lab setup. I will cover how and why at the beginning of the first meeting.</p><p>
+If you are a novice: please consider spending money on a prebuilt lab setup. I will cover how and why at the beginning of the first meeting.
+</p><p>
+https://ilabs.eccouncil.org/ethical-hacking-exercises/
+</p><p>
 Since the O' platform doesn't enable remote viewing of your screen - I can not/will not troubleshoot your setup.</p><p>
 The class is only 8 hours. I will point out certain features of tools that are critical to your exam success. If you install the tools before class you will be ready for your post class / exam preparation process.</p>
 Plan to spend 30 hours on labs. </p><p>
