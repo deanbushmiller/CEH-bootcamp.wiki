@@ -1,4 +1,5 @@
-<p>For every lab that you do answer the following questions:
+<p><b>For every lab that you do answer the following questions:</b>
+https://vimeo.com/503677420
 </p><p>What step of penetration testing are we currently performing?
 </p><p>Does this give us data for other steps?
 </p><p>Why are we doing this?
@@ -25,4 +26,3 @@ https://tools.kali.org/information-gathering/firewalk
 </p><p>11 Ettercap /bettercap
 </p><p>13 John the Ripper 
 </p><p>15 Maltego </p>
-<iframe src="https://player.vimeo.com/video/503677420?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=56727" width="400" height="300" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="CEH-11-labs-000"></iframe>
