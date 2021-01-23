@@ -1,4 +1,4 @@
-<p><b>For every lab that you do answer the following questions:</b>
+<p><b>For every lab that you do, answer the following questions:</b>
 https://vimeo.com/503677420
 </p><p>What step of penetration testing are we currently performing?
 </p><p>Does this give us data for other steps?
