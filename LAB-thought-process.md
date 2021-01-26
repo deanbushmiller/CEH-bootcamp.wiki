@@ -11,6 +11,9 @@ https://vimeo.com/503677420
 </p><p></p><p>
 I will build a recording for each lab below.
 </p><p>1 Metasploit
+</p><p> 3 Scanning
+</p><p> 6
+</p><p> 10
 </p><p>2 OpenVAS 
 </p><p>3 Nmap
 </p><p>3.1 NMAP script engine 
