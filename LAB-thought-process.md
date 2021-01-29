@@ -13,7 +13,7 @@ I will build a recording for each lab below.
 </p><p>1 Metasploit
 </p><p> Scanning https://vimeo.com/504988333
 </p><p> System hacking https://vimeo.com/505905232
-</p><p>2 OpenVAS 
+</p><p>2 OpenVAS Vulnerability scanning https://vimeo.com/506310903
 </p><p>3 Nmap
 </p><p>3.1 NMAP script engine 
 </p><p>4 Wireshark
