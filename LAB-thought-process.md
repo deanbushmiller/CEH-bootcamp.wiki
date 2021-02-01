@@ -19,7 +19,11 @@ I will build a recording for each lab below.
 </p><p>6 Cain & Abel Passwords (MItM & Hash dump inspection) https://vimeo.com/507285897
 </p><p></p><p>==Spend > 30 min
 https://tools.kali.org/information-gathering/firewalk
-</p><p>1 Firewalk 
+</p><p>1 Firewalk
+</p><p>video 3 minutes https://learning.oreilly.com/videos/introduction-to-penetration/9781771375245/9781771375245-video234009
+</p><p>Tool updated last 2004 http://packetfactory.openwall.net/projects/firewalk/
+</p><p>Kali page https://tools.kali.org/information-gathering/firewalk
+</p><p>Original talk as PPT: https://docs.google.com/presentation/d/1vEUnULRsVZmhXbZeeXoNhww7oD3Nvhiz8CyLJ6EO-2M/edit?usp=sharing
 </p><p>2 Burp Suite
 </p><p>3 hping
 </p><p>4 Aircrack-ng 
