@@ -15,7 +15,7 @@ I will build a recording for each lab below.
 </p><p> System hacking https://vimeo.com/505905232
 </p><p>2 OpenVAS Vulnerability scanning https://vimeo.com/506310903
 </p><p>3 Nmap Scanning https://vimeo.com/506615034
-</p><p>5 Snort 
+</p><p>5 Snort IDS https://vimeo.com/506867367
 </p><p>6 Cain & Abel
 </p><p></p><p>==Spend > 30 min
 https://tools.kali.org/information-gathering/firewalk
