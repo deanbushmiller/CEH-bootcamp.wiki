@@ -24,7 +24,7 @@ https://tools.kali.org/information-gathering/firewalk
 </p><p>Tool updated last 2004 http://packetfactory.openwall.net/projects/firewalk/
 </p><p>Kali page https://tools.kali.org/information-gathering/firewalk
 </p><p>Original talk as PPT: https://docs.google.com/presentation/d/1vEUnULRsVZmhXbZeeXoNhww7oD3Nvhiz8CyLJ6EO-2M/edit?usp=sharing
-</p><p>2 Burp Suite
+</p><p>2 Burp Suite https://vimeo.com/507769865
 </p><p>3 hping
 </p><p>4 Aircrack-ng 
 </p><p>11 Ettercap /bettercap
