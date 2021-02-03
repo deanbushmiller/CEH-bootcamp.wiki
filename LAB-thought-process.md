@@ -14,9 +14,9 @@ I will build a recording for each lab below.
 </p><p>  Scanning https://vimeo.com/504988333
 </p><p>  System hacking https://vimeo.com/505905232
 </p><p>OpenVAS Vulnerability scanning https://vimeo.com/506310903
-</p><p>3 Nmap Scanning https://vimeo.com/506615034
-</p><p>5 Snort IDS https://vimeo.com/506867367
-</p><p>6 Cain & Abel Passwords (MItM & Hash dump inspection) https://vimeo.com/507285897
+</p><p>Nmap Scanning https://vimeo.com/506615034
+</p><p>Snort IDS https://vimeo.com/506867367
+</p><p>Cain & Abel Passwords (MItM & Hash dump inspection) https://vimeo.com/507285897
 </p><p></p><p>==Spend > 30 min
 https://tools.kali.org/information-gathering/firewalk
 </p><p>1 Firewalk
