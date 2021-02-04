@@ -24,8 +24,12 @@ https://tools.kali.org/information-gathering/firewalk
 </p><p>Tool updated last 2004 http://packetfactory.openwall.net/projects/firewalk/
 </p><p>Kali page https://tools.kali.org/information-gathering/firewalk
 </p><p>Original talk as PPT: https://docs.google.com/presentation/d/1vEUnULRsVZmhXbZeeXoNhww7oD3Nvhiz8CyLJ6EO-2M/edit?usp=sharing
-</p><p>2 Burp Suite https://vimeo.com/507769865
-</p><p>3 hping
+</p><p> Burp Suite https://vimeo.com/507769865
+</p><p> hping
+</p><p>Rick's 4 min. https://learning.oreilly.com/videos/tcp-ip/9781771370790/9781771370790-video167000
+</p><p>kali https://tools.kali.org/information-gathering/hping3
+</p><p>wiki http://wiki.hping.org/33
+</p><p>IDIP Idle scan https://nmap.org/book/idlescan.html
 </p><p>4 Aircrack-ng 
 </p><p>11 Ettercap /bettercap
 </p><p>13 John the Ripper 
