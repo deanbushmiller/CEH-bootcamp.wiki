@@ -9,7 +9,7 @@ https://vimeo.com/503677420
 </p><p>Can I reproduce this in the future?
 </p><p>Can I use this again for another client?
 </p><p></p><p>
-I will build a recording for each lab below.
+Lab recordings & details necessary for exam below
 </p><p>Metasploit
 </p><p>  Scanning https://vimeo.com/504988333
 </p><p>  System hacking https://vimeo.com/505905232
@@ -30,7 +30,10 @@ https://tools.kali.org/information-gathering/firewalk
 </p><p>kali https://tools.kali.org/information-gathering/hping3
 </p><p>wiki http://wiki.hping.org/33
 </p><p>IDIP Idle scan https://nmap.org/book/idlescan.html
-</p><p>4 Aircrack-ng 
+</p><p> Aircrack-ng https://www.aircrack-ng.org/
+</p><p> https://learning.oreilly.com/videos/professional-guide-to/9781771373555
+</p><p> $50 Tool https://www.amazon.com/Network-AWUS036AC-Long-Range-Wide-Coverage-High-Sensitivity/dp/B01B33WU82
+</p><p> $100 Real tool- not EXAM TOOL https://shop.hak5.org/products/wifi-pineapple
 </p><p>11 Ettercap /bettercap
 </p><p>13 John the Ripper 
 </p><p>15 Maltego </p>
