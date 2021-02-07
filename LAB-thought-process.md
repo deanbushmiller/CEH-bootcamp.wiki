@@ -9,9 +9,9 @@ https://vimeo.com/503677420
 </li><li>How am I documenting this process?
 </li><li>Can I reproduce this in the future?
 </li>Can I use this again for another client?
-</ul> 
+<li></ul> 
 </p><p></p><p>
-Lab recordings & details necessary for exam below
+<h3>Lab recordings & details necessary for exam below </h3>
 </p><p>Metasploit
 </p><p>  Scanning https://vimeo.com/504988333
 </p><p>  System hacking https://vimeo.com/505905232
@@ -21,7 +21,7 @@ Lab recordings & details necessary for exam below
 </p><p>Cain & Abel Passwords (MItM & Hash dump inspection) https://vimeo.com/507285897
 </p><p></p><p>==Spend > 30 min
 https://tools.kali.org/information-gathering/firewalk
-</p><p>1 Firewalk
+</p><p>Firewalk
 </p><p>video 3 minutes https://learning.oreilly.com/videos/introduction-to-penetration/9781771375245/9781771375245-video234009
 </p><p>Tool updated last 2004 http://packetfactory.openwall.net/projects/firewalk/
 </p><p>Kali page https://tools.kali.org/information-gathering/firewalk
