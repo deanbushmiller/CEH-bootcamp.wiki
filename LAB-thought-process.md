@@ -8,8 +8,8 @@ https://vimeo.com/503677420
 </li><li>What is the attacker stimulus and the victim response at a packet level?
 </li><li>How am I documenting this process?
 </li><li>Can I reproduce this in the future?
-</li>Can I use this again for another client?
-<li></ul> 
+</li><li>Can I use this again for another client?
+</li></ul> 
 </p><p></p><p>
 <h3>Lab recordings & details necessary for exam below </h3>
 </p><p>Metasploit
