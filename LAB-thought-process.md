@@ -34,6 +34,11 @@ https://tools.kali.org/information-gathering/firewalk
 </p><p> https://learning.oreilly.com/videos/professional-guide-to/9781771373555
 </p><p> $50 Tool https://www.amazon.com/Network-AWUS036AC-Long-Range-Wide-Coverage-High-Sensitivity/dp/B01B33WU82
 </p><p> $100 Real tool- not EXAM TOOL https://shop.hak5.org/products/wifi-pineapple
-</p><p>11 Ettercap /bettercap
-</p><p>13 John the Ripper 
-</p><p>15 Maltego </p>
+</p><p> Ettercap /bettercap
+</p><p> https://learning.oreilly.com/library/view/metasploit-penetration-testing/9781788623179/96b846b6-2d98-4117-9063-f3bbdd28260b.xhtml
+</p><p> John the Ripper
+</p><p> https://learning.oreilly.com/library/view/kali-linux-2018/9781789341768/ac73dd9e-cd65-41a3-975b-d1ea91ad9e63.xhtml
+</p><p> Maltego
+</p><p> https://courses.maltego.com/courses/maltego-essentials-v1
+</p><p> Extracting links - programming https://learning.oreilly.com/library/view/python-penetration-testing/9781787128187/ch26s03.html
+</p>
