@@ -1,13 +1,15 @@
-<p><b>For every lab that you do, answer the following questions:</b>
+<p><b><h2>For every lab that you do, answer the following questions:<h2></b>
 https://vimeo.com/503677420
-</p><p>What step of penetration testing are we currently performing?
-</p><p>Does this give us data for other steps?
-</p><p>Why are we doing this?
-</p><p>Is this an input or an output for another activity?
-</p><p>What is the attacker stimulus and the victim response at a packet level?
-</p><p>How am I documenting this process?
-</p><p>Can I reproduce this in the future?
-</p><p>Can I use this again for another client?
+<ul>
+<li>What step of penetration testing are we currently performing?
+</li><li>Does this give us data for other steps?
+</li><li>Why are we doing this?
+</li><li>Is this an input or an output for another activity?
+</li><li>What is the attacker stimulus and the victim response at a packet level?
+</li><li>How am I documenting this process?
+</li><li>Can I reproduce this in the future?
+</li>Can I use this again for another client?
+</ul> 
 </p><p></p><p>
 Lab recordings & details necessary for exam below
 </p><p>Metasploit
