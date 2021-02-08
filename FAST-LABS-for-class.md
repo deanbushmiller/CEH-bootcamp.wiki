@@ -1,12 +1,13 @@
 These are simple labs for online to give you questions for class:
 To be clear you only have permission to do these actions and no more. Do not do them against your own network or organization unless you have written permission.
-<br>02 footprinting:
+<br>02 Footprinting:
 <br>Passive: Site Report against ExpandingSecurity.com https://sitereport.netcraft.com/?url=https%3A%2F%2Fwww.expandingsecurity.com
 <br>Domain Name System: find the email server related to ExpandingSecurity.com
 <br>https://mxtoolbox.com/SuperTool.aspx or https://www.ultratools.com/tools/dnsLookup
 <br> find your IP and location https://ipgeolocation.io/ip-location/
 <br>
-<br>03 Scanning (only if you are on a home network with permission) NEVER AT WORK!
+<br>03 Scanning:
+<br>(only if you are on a home network with permission) NEVER AT WORK!
 <br>Quick Scan only http://nmap.online-domain-tools.com/
 
 
