@@ -6,7 +6,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br>https://mxtoolbox.com/SuperTool.aspx or https://www.ultratools.com/tools/dnsLookup
 <br> find your IP and location https://ipgeolocation.io/ip-location/
 <br>
-<br>03 Scanning (only of you are on a home network without VPN & permission)
+<br>03 Scanning (only if you are on a home network with permission) NEVER AT WORK!
 <br>Quick Scan only http://nmap.online-domain-tools.com/
 
 
