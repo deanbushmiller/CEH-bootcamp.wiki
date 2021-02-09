@@ -9,7 +9,12 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br>03 Scanning:
 <br>(only if you are on a home network with permission) NEVER AT WORK!
 <br>Quick Scan only http://nmap.online-domain-tools.com/
-
+<br>
+<br>04 Enumeration
+<br>Go here https://nmap.org/nsedoc/scripts/
+<br> you will get the index page listing all the nmap scripts
+<br> use your browser's find tool to count the number of core services enumeration scripts
+<br> Report to the instructor your 9 core services count. What does this mean to you?
 
 
 
