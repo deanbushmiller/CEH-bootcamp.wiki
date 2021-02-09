@@ -17,7 +17,8 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br> Report to the instructor your 9 core services count. What does this mean to you?
 <br>
 <br>05 Vulnerability Assessment
-<br> Open 05 mindmap navigate to 11.2.1 Review each of these
+<br> Open 05 mindmap navigate to 11.2.1 Review all 5 of these
+<br> Map them to a CAPEC ID https://capec.mitre.org/about/index.html
 <br> Report to the instructor:  which of these was or is the worst in your environment (your last job) Why?
 <br>
 
