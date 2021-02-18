@@ -1,0 +1,1 @@
+Week 2: Footprinting, Reconnaissance, Scanning & Sniffing
