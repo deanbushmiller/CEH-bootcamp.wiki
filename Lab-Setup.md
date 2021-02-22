@@ -26,7 +26,7 @@ You can learn the workstation product on your own but when you start porting to 
 <br> Metasploitable 3 both Win & Lin (2-5 hours)
 <br> To build your own
 <br> Windows: Clients: Win10 Win8 Servers: Win12, Win16
-<br> Linux: Clients: Ubun14, Servers: RPM, Debian
+<br> Linux: Clients: Ubun14, Servers: RPM, Debian https://en.wikipedia.org/wiki/List_of_Linux_distributions
 <br> Every service that you attack in your lab must be setup by you and be as unpatched as possible. Install everything like the real world enterprise environment. Look at administrator training from the vendor. Watch youtube and see what mistakes administrators make.
 
 Hardware: Virtual or physical
