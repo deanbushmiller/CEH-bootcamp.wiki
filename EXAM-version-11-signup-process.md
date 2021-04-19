@@ -18,4 +18,4 @@ Accepted “Official” training solutions: Instructor-Led (ILT) or Academic Lea
 9. Buy exam via ECC for their online system (not PROMETRIC) https://store.eccouncil.org/product/ceh-ecc-exam-center-voucher/ $950
 10. Follow the next set of instructions to sit your exam. They will changes this set of instructions often.
 <br><br><br>
-Many certification bodies do this convoluted process to drive business to their training. ECC has perfected it. Do not try to change it, get mad, or start a war. Get your cert and move on.
+Many certification bodies do this convoluted process to drive business to their training. ECC has perfected it. Do not try to change it, get mad, or start a war. Please do not give them any more money that absolutely necessary. Get your cert and move on.
