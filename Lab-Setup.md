@@ -37,3 +37,5 @@ Hardware: Virtual or physical
 
 Internet connection: big or biggest, & multiple
 For testing purposes moving or building virtual images will be incredibly time-consuming. There have been many times where testers are locked out by the network defenses due to a shun or block. If you are on a tight deadline you must have a back up Internet connection and not rely on your P.O.C. for configuring the remote firewall.
+
+If this discussion is over your head go back to the top and do Certification seekers process.
