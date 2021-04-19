@@ -1,5 +1,5 @@
-You have to make a decision about your lab setup: Professional or Certification seeker.
-<br>Certification seekers: 
+You have to make a decision about your lab setup: Professional or Certification seeker.<br>
+<br><b>Certification seekers:</b>
 <br> Sign up for lab environments that will complete all of the exam objectives. ECC charges $200 for the most complete 40 hours of continuous lab. https://store.eccouncil.org/product/ilabs-ceh/ There are other labs out there, not as good.  The amount of money you spend is directly proportional to the number of labs that you will receive and the completeness of the environment. ECCouncil's vendor support this lab environment much better than all of the others. Completeness, speed of support, and quality are the metrics you care about.
 
 <br>Professionals have many choices:
