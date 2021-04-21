@@ -8,6 +8,7 @@ Glossary converted to notecards. Read the CEH glossary. Learn to convert it to s
 
 Skills & Activities of class: 
 * Mindmaps will form the basis of our discussion, no slide reading, no definitions.
+* GETHELP - Given an O.S. or Software what are the specific help tools?
 * SANOT - Recognize where you are in hacking process; how you jump to other stages; what tool will you use? = Stage At,Next,Or & Tool
 * Toolswap - What tool are you using? What is another tool on same O.S.? What is another tool on another O.S.?
 * PSRF -  Hacker and victim interact via the network, capture the packets, which is the relevant packet stimulus / response,  how do you write a good/great wireshark display filter? This is your artifact. = Packet Stimulus Response Filter
