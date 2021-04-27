@@ -12,5 +12,6 @@ Skills & Activities of class:
 * SANOT - Recognize where you are in hacking process; how you jump to other stages; what tool will you use? = Stage At,Next,Or & Tool
 * Toolswap - What tool are you using? What is another tool on same O.S.? What is another tool on another O.S.?
 * PSRF -  Hacker and victim interact via the network, capture the packets, which is the relevant packet stimulus / response,  how do you write a good/great wireshark display filter? This is your artifact. = Packet Stimulus Response Filter
+* > https://www.wireshark.org/docs/dfref/
 * HacBizRep - What is your artifact / proof? Where did it come from? Will it prompt action, fear, or both? = Hacking Business Report.
 
