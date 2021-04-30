@@ -22,3 +22,19 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br> Report to the instructor:  which of these was or is the worst in your environment (your last job) Why?
 <br>
 
+``* LABS from ECC that you should NOT do:``
+``* Most fo the time the labs are good at what they do: they teach the ECC way. every once in a while, ah no.``
+``* MOD06- system hacking``
+``* Lab 3 - these tools do not work as you expect``
+``* Task 1: User System Monitoring and Surveillance using Power Spy (cannot get in or out of stealth mode unless you buy)``
+``* Task 2: User System Monitoring and Surveillance using Spytech SpyAgent - (these are end user tools not professional)``
+``* my only argument for using them is: previously installed / living off the land?????``
+``* Task 3: Hide Files using NTFS Streams ( as of 2021-04-29 - wrong instructions)``
+``* Lab 4``
+``* Task 4: Clear Windows Machine Logs using CCleaner``
+``* If you do not know why read this:``
+``* https://www.zdnet.com/article/avast-no-plans-to-discontinue-ccleaner-following-second-hack-in-two-years/``
+
+
+
+
