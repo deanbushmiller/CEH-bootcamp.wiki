@@ -1,1 +1,0 @@
-Week 7: Web Applications and SQL injection
