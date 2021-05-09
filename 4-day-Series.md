@@ -1,4 +1,4 @@
-Comming in June/July
+Coming in June/July to O'
 You need to prepare every week before class or you will be floating along - "watching / not doing"
 You can do the series in ALMOST any order - BUT you must do Week 1 to prepare and the current week we are covering in advance.
 
