@@ -12,7 +12,7 @@ https://vimeo.com/503677420
 </li></ul> 
 </p><p></p><p>
 <h3>Lab recordings & details necessary for exam below </h3>
-</p><p>Metasploit
+</p><p>Metasploit https://vimeo.com/504988333
 </p><p>  Scanning https://vimeo.com/504988333
 </p><p>  System hacking https://vimeo.com/505905232
 </p><p>OpenVAS Vulnerability scanning https://vimeo.com/506310903
