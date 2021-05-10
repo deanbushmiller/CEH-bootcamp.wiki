@@ -24,7 +24,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br> Map them to a CAPEC ID https://capec.mitre.org/about/index.html
 <br> Report to the instructor:  which of these was or is the worst in your environment (your last job) Why?
 <br>
-<br>
-<br>
-<br>
-<br>
+## 08 Sniffing
+<br>Install wireshark https://www.wireshark.org/download.html
+<br>Download captures files from main page https://github.com/deanbushmiller/CEH-bootcamp/blob/master/Mod-08-SNIFF-STIM-RESP.zip 
+<br>Think Stimulus / Response / Listen + Filter
