@@ -8,9 +8,18 @@
 ## Since the O' platform doesn't enable remote viewing of your screen - I can not troubleshoot your setup.</p><p>
 The class is only 8 hours. I will point out certain features of tools that are critical to your exam success. 
 
-## Knowing the OS:
+## Knowing the OS
 <br> windows all versions https://www.amazon.com/Inside-Windows-NT-Microsoft-Programming/dp/1572316772
 <br> Linux http://www.linuxfromscratch.org/
 <br> for the truly masochistic Minux : https://www.amazon.com/Operating-Systems-Design-Implementation-3rd/dp/0131429388
 
 
+## You want more?
+Signup within 5 days of live class and you will get an account on VMLT
+Fill out this form https://docs.google.com/forms/d/1xIraJSqu9hrzmi30gfnEvFcFWzmWkt0YJI_poTNYZ6Q/
+Cost is $4 to pay for storage
+It includes:
+* Exam level Quizzes
+* Video of each ECC lab
+* Packet Captures of each ECC lab
+* Mindmaps in HTML form (like class)
