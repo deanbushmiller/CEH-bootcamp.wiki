@@ -17,12 +17,13 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br> you will get the index page listing all the nmap scripts
 <br> use your browser's find tool to count the number of core services enumeration scripts
 <br> Q&A subject: 04.B #1 list 9 core services count. #2 What does this mean to you?
-<br> Advanced: https://enterprise-demo.portswigger.net/ for Wieners Widgets
-<br>  which can be fixed fastest and why - Q&A subject: 04.A
+
 ## 05 Vulnerability Assessment
 <br> Open 05 mindmap navigate to 11.2.1 Review all 5 of these
 <br> Map them to a CAPEC ID https://capec.mitre.org/about/index.html
 <br> Report to the instructor:  which of these was or is the worst in your environment (your last job) Why?
+<br> Advanced: https://enterprise-demo.portswigger.net/ for Wieners Widgets
+<br>  which can be fixed fastest and why - Q&A subject: 04.A
 <br>
 ## 08 Sniffing
 <br>Install wireshark https://www.wireshark.org/download.html
