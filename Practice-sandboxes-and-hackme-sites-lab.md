@@ -1,4 +1,4 @@
-# These come in two major forms downloadable & login. They are not safe to run on production network.#
+# These come in two major forms downloadable & login. They are not safe to run on production network.
 ## Downloadable:
 Do you have a lab you can sit this in? Can you setup a web server? Do you have virtualization tool that matches image:
 ### General:
