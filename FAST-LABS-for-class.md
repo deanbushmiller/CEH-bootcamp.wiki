@@ -6,7 +6,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br>Domain Name System: find the email server related to ExpandingSecurity.com
 <br>https://mxtoolbox.com/SuperTool.aspx or https://www.ultratools.com/tools/dnsLookup
 <br> find your IP and location https://ipgeolocation.io/ip-location/
-### <br> Advanced: no hints - www.certifiedhacker.com
+<br> Advanced: no hints - www.certifiedhacker.com
 <br>
 ## 03 Scanning
 <br>(only if you are on a home network with permission) NEVER AT WORK!
