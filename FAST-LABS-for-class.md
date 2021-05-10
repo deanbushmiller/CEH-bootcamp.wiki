@@ -1,7 +1,7 @@
 These are simple labs for online to give you questions for class:
 To be clear you only have permission to do these actions and no more. Do not do them against your own network or organization unless you have written permission.
 <br>
-<br>## 02 Footprinting:
+## 02 Footprinting:
 <br>Passive: Site Report against ExpandingSecurity.com https://sitereport.netcraft.com/?url=https%3A%2F%2Fwww.expandingsecurity.com
 <br>Domain Name System: find the email server related to ExpandingSecurity.com
 <br>https://mxtoolbox.com/SuperTool.aspx or https://www.ultratools.com/tools/dnsLookup
