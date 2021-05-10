@@ -5,6 +5,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br>Domain Name System: find the email server related to ExpandingSecurity.com
 <br>https://mxtoolbox.com/SuperTool.aspx or https://www.ultratools.com/tools/dnsLookup
 <br> find your IP and location https://ipgeolocation.io/ip-location/
+<br> Advanced: no hints - www.certifiedhacker.com
 <br>
 <br>03 Scanning:
 <br>(only if you are on a home network with permission) NEVER AT WORK!
@@ -21,4 +22,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 <br> Map them to a CAPEC ID https://capec.mitre.org/about/index.html
 <br> Report to the instructor:  which of these was or is the worst in your environment (your last job) Why?
 <br>
-
+<br>
+<br>
+<br>
+<br>
