@@ -13,6 +13,8 @@ The class is only 8 hours. I will point out certain features of tools that are c
 <br> Linux http://www.linuxfromscratch.org/
 <br> for the truly masochistic Minux : https://www.amazon.com/Operating-Systems-Design-Implementation-3rd/dp/0131429388
 
+## Knowing the packet
+<br> start here https://packetlife.net/blog/2010/jun/7/understanding-tcp-sequence-acknowledgment-numbers/
 
 ## You want more?
 Signup within 5 days of live class and you will get an account on VMLT (only for class attendees)
