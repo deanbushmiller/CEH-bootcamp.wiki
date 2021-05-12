@@ -17,8 +17,8 @@ The class is only 8 hours. I will point out certain features of tools that are c
 ## You want more?
 Signup within 5 days of live class and you will get an account on VMLT (only for class attendees)
 * Fill out this
-* https://docs.google.com/forms/d/1xIraJSqu9hrzmi30gfnEvFcFWzmWkt0YJI_poTNYZ6Q/
-* Cost is  to pay for storage
+* https://forms.gle/UNh33j5zooLqciG78
+* $5 cost is to pay for my cloud severs (payment is later)
 It includes:
 * Exam level Quizzes
 * Video of each ECC lab
