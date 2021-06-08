@@ -6,8 +6,8 @@
 1. min.135	#-08	https://eccouncil.learnondemand.net/Lab/38846	Sniffing
 
 ### Session 2
-* min.095	#-04	https://eccouncil.learnondemand.net/Lab/38853	Enumeration
-* min.065	#-05	https://eccouncil.learnondemand.net/Lab/38854	Vulnerability Analysis
+1. min.095	#-04	https://eccouncil.learnondemand.net/Lab/38853	Enumeration
+1. min.065	#-05	https://eccouncil.learnondemand.net/Lab/38854	Vulnerability Analysis
 
 ### Session 3
 1. min.190	#-06	https://eccouncil.learnondemand.net/Lab/38847	System Hacking (lab3task1 FAIL)
