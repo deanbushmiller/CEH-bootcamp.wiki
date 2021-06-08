@@ -1,4 +1,4 @@
-# These map to the ECC labs for CEHv11
+# These map to the ECC labs for CEHv11 / you must buy an account from ECC
 ## they also map directly to the captures on the main page
 ### Session 1
 1. min.190	#-02	https://eccouncil.learnondemand.net/Lab/38844	Footprinting and Reconnaissance
