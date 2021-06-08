@@ -1,6 +1,6 @@
 # These map to the ECC labs for CEHv11
 ## To gain access you must buy an account from ECC https://store.eccouncil.org/product/ilabs-ceh/
-## they also map directly to the captures on the main page
+## Below the #- map directly to the captures on the main page
 ### Session 1
 1. min.190	#-02	https://eccouncil.learnondemand.net/Lab/38844	Footprinting and Reconnaissance
 1. min.120	#-03	https://eccouncil.learnondemand.net/Lab/38845	Scanning Networks
