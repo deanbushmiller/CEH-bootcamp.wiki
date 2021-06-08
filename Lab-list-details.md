@@ -1,13 +1,18 @@
 # These map to the ECC labs for CEHv11
 ## they also map directly to the captures on the main page
-* Domain	Lab Min	LOD-lab #	T-Session #	URL@ LODs
-* Footprinting and Reconnaissance	190	2	1	https://eccouncil.learnondemand.net/Lab/38844
-* Scanning Networks	120	3	1	https://eccouncil.learnondemand.net/Lab/38845
-* Sniffing	135	8	1	https://eccouncil.learnondemand.net/Lab/38846
-* Enumeration	95	4	2	https://eccouncil.learnondemand.net/Lab/38853
-* Vulnerability Analysis	65	5	2	https://eccouncil.learnondemand.net/Lab/38854
-* System Hacking (lab3task1 FAIL)	190	6	3	https://eccouncil.learnondemand.net/Lab/38847
-* Session Hijacking	40	11	3	https://eccouncil.learnondemand.net/Lab/38855
-* Hacking Web Servers	80	13	4	https://eccouncil.learnondemand.net/Lab/38851
-* Hacking Web Applications	190	14	4	https://eccouncil.learnondemand.net/Lab/38858
-* SQL Injection	50	15	4	https://eccouncil.learnondemand.net/Lab/38857
+### Session 1
+1. min.190	#-02	https://eccouncil.learnondemand.net/Lab/38844	Footprinting and Reconnaissance
+1. min.120	#-03	https://eccouncil.learnondemand.net/Lab/38845	Scanning Networks
+1. min.135	#-08	https://eccouncil.learnondemand.net/Lab/38846	Sniffing
+
+### Session 2
+* min.095	#-04	https://eccouncil.learnondemand.net/Lab/38853	Enumeration
+* min.065	#-05	https://eccouncil.learnondemand.net/Lab/38854	Vulnerability Analysis
+
+### Session 3
+1. min.190	#-06	https://eccouncil.learnondemand.net/Lab/38847	System Hacking (lab3task1 FAIL)
+1. min.040	#-11	https://eccouncil.learnondemand.net/Lab/38855	Session Hijacking
+### Session 4
+1. min.080	#-13	https://eccouncil.learnondemand.net/Lab/38851	Hacking Web Servers
+1. min.190	#-14	https://eccouncil.learnondemand.net/Lab/38858	Hacking Web Applications
+1. min.050	#-15	https://eccouncil.learnondemand.net/Lab/38857	SQL Injection
