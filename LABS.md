@@ -126,3 +126,23 @@ https://tools.kali.org/information-gathering/firewalk
 1. min.080	#-13	https://eccouncil.learnondemand.net/Lab/38851	Hacking Web Servers
 1. min.190	#-14	https://eccouncil.learnondemand.net/Lab/38858	Hacking Web Applications
 1. min.050	#-15	https://eccouncil.learnondemand.net/Lab/38857	SQL Injection
+
+# If you want free unstructured labs
+## These come in two major forms downloadable & login. They are not safe to run on production network.
+### Downloadable:
+Do you have a lab you can sit this in? Can you setup a web server? Do you have virtualization tool that matches image?
+### General:
+https://www.vulnhub.com/
+### Specific to web hacking and web apps:
+https://www.vulnhub.com/entry/damn-vulnerable-web-application-dvwa-107,43/
+https://dvwa.co.uk/
+http://www.itsecgames.com/
+https://google-gruyere.appspot.com/part1
+### Login:
+
+### Paid:
+https://www.hackthebox.eu/
+### Free:
+https://overthewire.org/wargames/
+
+http://certifiedhacker.com/ a real website with no instructions- great for recon stage. ( from eccouncil)
