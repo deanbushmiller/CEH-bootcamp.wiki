@@ -117,7 +117,7 @@ https://tools.kali.org/information-gathering/firewalk
 
 ### Session 2
 1. min.095	#-04	https://eccouncil.learnondemand.net/Lab/38853	Enumeration.   [Video](https://vimeo.com/562436914)
-1. min.065	#-05	https://eccouncil.learnondemand.net/Lab/38854	Vulnerability Analysis.   [Video](https://vimeo.com/562399923)
+1. min.065	#-05	https://eccouncil.learnondemand.net/Lab/38854	Vulnerability Analysis.   [Video](https://vimeo.com/562484877)
 
 ### Session 3
 1. min.190	#-06	https://eccouncil.learnondemand.net/Lab/38847	System Hacking (l3t1=FAIL).   [Video](https://vimeo.com/562359617)
