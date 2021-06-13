@@ -111,21 +111,21 @@ https://tools.kali.org/information-gathering/firewalk
 ### To gain access you must buy an account from ECC https://store.eccouncil.org/product/ilabs-ceh/
 ### Below the #- map directly to the captures on the main page
 ### Session 1
-1. min.190	#-02	https://eccouncil.learnondemand.net/Lab/38844	Footprinting and Reconnaissance
-1. min.120	#-03	https://eccouncil.learnondemand.net/Lab/38845	Scanning Networks
-1. min.135	#-08	https://eccouncil.learnondemand.net/Lab/38846	Sniffing
+1. min.190	#-02	https://eccouncil.learnondemand.net/Lab/38844	Footprinting and Reconnaissance.  [Video](https://vimeo.com/562451579)
+1. min.120	#-03	https://eccouncil.learnondemand.net/Lab/38845	Scanning Networks.   [Video](https://vimeo.com/562357040)
+1. min.135	#-08	https://eccouncil.learnondemand.net/Lab/38846	Sniffing.   [Video](https://vimeo.com/562347091)
 
 ### Session 2
-1. min.095	#-04	https://eccouncil.learnondemand.net/Lab/38853	Enumeration
-1. min.065	#-05	https://eccouncil.learnondemand.net/Lab/38854	Vulnerability Analysis
+1. min.095	#-04	https://eccouncil.learnondemand.net/Lab/38853	Enumeration.   [Video](https://vimeo.com/562436914)
+1. min.065	#-05	https://eccouncil.learnondemand.net/Lab/38854	Vulnerability Analysis.   [Video](https://9)
 
 ### Session 3
-1. min.190	#-06	https://eccouncil.learnondemand.net/Lab/38847	System Hacking (lab3task1 FAIL)
-1. min.040	#-11	https://eccouncil.learnondemand.net/Lab/38855	Session Hijacking
+1. min.190	#-06	https://eccouncil.learnondemand.net/Lab/38847	System Hacking (l3t1=FAIL).   [Video](https://vimeo.com/562359617)
+1. min.040	#-11	https://eccouncil.learnondemand.net/Lab/38855	Session Hijacking.    [Video](https://vimeo.com/562333153)
 ### Session 4
-1. min.080	#-13	https://eccouncil.learnondemand.net/Lab/38851	Hacking Web Servers
-1. min.190	#-14	https://eccouncil.learnondemand.net/Lab/38858	Hacking Web Applications
-1. min.050	#-15	https://eccouncil.learnondemand.net/Lab/38857	SQL Injection
+1. min.080	#-13	https://eccouncil.learnondemand.net/Lab/38851	Hacking Web Servers.    [Video](https://vimeo.com/562334915)
+1. min.190	#-14	https://eccouncil.learnondemand.net/Lab/38858	Hacking Web Applications.    [Video](https://vimeo.com/562324144)
+1. min.050	#-15	https://eccouncil.learnondemand.net/Lab/38857	SQL Injection.    [Video](https://vimeo.com/562311952)
 
 # If you want free unstructured labs
 ## These come in two major forms downloadable & login. They are not safe to run on production network.
