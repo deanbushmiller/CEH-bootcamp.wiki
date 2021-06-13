@@ -139,7 +139,7 @@ https://dvwa.co.uk/
 http://www.itsecgames.com/
 https://google-gruyere.appspot.com/part1
 ### Login:
-
+https://www.offensive-security.com/labs/individual/
 ### Paid:
 https://www.hackthebox.eu/
 ### Free:
