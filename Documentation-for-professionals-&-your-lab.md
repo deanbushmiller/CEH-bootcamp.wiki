@@ -46,13 +46,13 @@ STEPs: if you are doing an ECC lab those steps match my video. Some steps do not
 But when you start lab you are at step 0
 
 * db07.mod02.lab1.task1.step0.clickalab.com
-Above is my unique, valid, and understandable dns query that has no record, generates a packet, and will be logged.
+* Above is my unique, valid, and understandable dns query that has no record, generates a packet, and will be logged.
 
 As you march thru your labs change the digits (except your name##) I know it is you, I can see where it came from, and you can add more to the LEFT SIDE as long as it follows the RFC above.
 
 ### Ping your FQDN with a packet count of 1, depending on your OS the switches will be different.
 
-up-arrow: As long as you keep your command prompt open you can use the up-arrow to retrieve the previous ping and change the numbers.
+* up-arrow: As long as you keep your command prompt open you can use the up-arrow to retrieve the previous ping and change the numbers.
 
 You could ping the instructor without capturing, thank you very much it's nice to see you too. But the whole point is for you to sharpen your skills and build a process for documentation of your activities. Wireshark or Tshark is the tool for documentation.
 
@@ -62,7 +62,7 @@ You could ping the instructor without capturing, thank you very much it's nice t
 * (you will see the incrementation of packets captured)
 Look up the three switches above in my syntax in this document:  https://www.wireshark.org/docs/man-pages/tshark.html
 
-File names match the labs.
+* File names match the labs.
 
 Do lab packet stimulus to victim and pings to clickalab.com
 When you are done the lab CTRL-Z to stop capture
