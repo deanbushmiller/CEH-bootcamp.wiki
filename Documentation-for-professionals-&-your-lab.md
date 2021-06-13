@@ -78,62 +78,6 @@ Send them to yourself or me. But you might want to see deeper into the capture- 
 
 ENCRYPTION IS IN OUR WAY
 
-This is much more on your own for advanced students:
+This is more on your own for advanced students:
 
 https://support.f5.com/csp/article/K50557518
-Topic
-You should consider using this procedure under the following conditions:
-You want to decrypt and examine SSL application data using the SSL session key.
-You want to log the SSL session keys on the client system.
-You are using either the Firefox or Google Chrome browsers on the client system to access a web application.
-Description
-You can decrypt SSL traffic using the SSL session keys. To log SSL session keys, you can use the ssldump command described in K10209: Overview of packet tracing with the ssldump utility or irules or using iRules in K16700: Decrypting SSL traffic using the SSL::sessionsecret iRules command. Alternatively, you can also set the SSLKEYLOGFILE environment variable to a filename on the client operating system to log the SSL key information. This method is useful under any of the following conditions:
-Due to security reasons, you can only log the SSL session key of one user.
-You have no access to, or you do not want to run commands on, the BIG-IP system.
-You can use this method to decrypt both RSA as well as Diffie-Hellman-based key exchanges (such as DHE or ECDHE).
-Prerequisites
-You must meet the following prerequisites to use this procedure:
-You are using either the Firefox or Chrome browsers on the client system to access a web application.
-You have Wireshark installed on the client system.
-Procedures
-To decrypt SSL traffic by setting the SSLKEYLOGFILE environment variable when using Firefox or Chrome, perform the following two procedures, as appropriate for your computer's operating system:
-Logging the SSL session keys on one of the following client systems by setting the SSLKEYLOGFILE environment variable:
-Log the SSL session keys on Windows
-Log the SSL session keys on Mac
-Log the SSL session keys on Linux
-Load the SSL key log file in Wireshark
-Since CEH Students  use Kali or Parrot:
-Log the SSL session keys on Linux
-To log the SSL session keys on Linux by setting the SSLKEYLOGFILE, perform the following procedure:
-Impact of procedure: Performing the following procedure should not have a negative impact on your system.
-Log in to Linux.
-Close all Firefox and Chrome browsers.
-Open a terminal for command line access.
-Set the SSLKEYLOGFILE environment variable for your account by using the following command syntax:
-export SSLKEYLOGFILE="/home/<account_name>/sslkeyfile"
-For example:
-export SSLKEYLOGFILE="/home/user1/sslkeyfile"
-Start your packet capture application. For example, Wireshark or tcpdump.
-Start Firefox or Chrome from the same terminal.
-For example:
-Firefox &
-Note: You must start the browser from the same command terminal because the session variable is set only on the terminal.
-Access a web application and perform the steps you want to troubleshoot. As you do this, the SSL session keys are logged in the file you specified in Step 4.
-Note: After you perform the Uploading the SSL key log file in Wireshark procedure and review the decrypted packet capture file, you can delete the SSL log file to revert your changes by entering the following command: export SSLKEYLOGFILE="".
-Load the SSL key log file in Wireshark
-Open Wireshark on your client system.
-Go to Edit > Preferences > Protocols > TLS.
-Note: For Wireshark versions earlier than 3.0.0, go to Edit > Preferences > Protocols > SSL.
-For the (Pre)-Master-Secret log filename, select Browse and locate the SSL log file you created.
-Select OK.
-Open the packet capture file in Wireshark.
-In the Wireshark packet window, select previously encrypted packets to view unencrypted application data.
-
-
-Look up each of these to build your process, test it with me before class and we will discuss in class.
-
-
-
-
-
-
