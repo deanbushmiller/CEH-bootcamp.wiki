@@ -8,3 +8,37 @@
 1. Open the file 4-dayCEH11-Topic-Mindmaps-20210609.pdf from O' resource section
 1. Open the lab from [LAB-Overview-PDFs](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Overview-PDFs)
 1. Open packet capture & txt files from correct folder that matches the module # [LAB-Capture-pcapng](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Capture-pcapng) NOTE if you have wireshark installed the browser should prompt you to open the file
+
+## Notes for each section
+
+### 01
+* learning how to learn the basics: phases, tools, labs, and interacting with the instructor.
+
+### 02
+* Footprinting is the ECC word for Reconnaissance
+* Fingerprinting is the Nmap term for identification of the the O.S. and service version
+
+### 03
+*
+
+### 08
+* why is it out of order? you need a foundation on packets and Wireshark to make the most of course and labs.
+
+### 04
+* 
+
+### 05
+* 
+
+### 06
+* As a replacement free course: https://www.offensive-security.com/metasploit-unleashed/
+
+### 11
+*
+
+### 13
+*
+### 14
+*
+### 15
+*
