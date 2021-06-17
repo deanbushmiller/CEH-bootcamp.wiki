@@ -31,7 +31,9 @@
 * 
 
 ### 06
-* As a replacement free course: https://www.offensive-security.com/metasploit-unleashed/
+* As a replacement free courses
+* https://www.tutorialspoint.com/metasploit/index.htm
+* https://www.offensive-security.com/metasploit-unleashed/
 
 ### 11
 *
