@@ -22,7 +22,7 @@
 *
 
 ### 08
-* why is it out of order? you need a foundation on packets and Wireshark to make the most of course and labs.
+* Why is it out of order? (it matches the ECC lab numbering) You need a foundation on packets and Wireshark to make the most of the course and labs.
 
 ### 04
 * 
