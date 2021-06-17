@@ -25,7 +25,7 @@
 * Why is it out of order? (it matches the ECC lab numbering) You need a foundation on packets and Wireshark to make the most of the course and labs.
 
 ### 04
-* 
+* NTP: DDOS reading https://www.cloudflare.com/learning/ddos/ntp-amplification-ddos-attack/
 
 ### 05
 * 
