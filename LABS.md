@@ -161,14 +161,12 @@ If you need AWS account consider using the service abine.com to create an anonym
 * Phone
 * Address
 * CreditCard
-* To build the new account https://aws.amazon.com/resources/create-account/
-1. After AWS account is created
+* To build the new account go to  https://aws.amazon.com/resources/create-account/
+After AWS account is created
 1. Login
-1. Region us-west-1
+1. Set the Region: us-west-1
 1. From Services EC2
 1. Images AMIs
-1. Search:
-1. Public Images
-1. Owner
+1. Search: Public Images
 1. ami-0ec1bc0046d6cf5c6
 1. IF you are in the wrong region it will not show.
