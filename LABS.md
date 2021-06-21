@@ -146,3 +146,29 @@ https://www.hackthebox.eu/
 https://overthewire.org/wargames/
 
 http://certifiedhacker.com/ a real website with no instructions- great for recon stage. ( from eccouncil)
+
+### UNTIL 20210701 if you want an AWS victim lab based upon Metasploitable 3
+* The recording is here: https://vimeo.com/565808686
+* Using a public AWS  AMI image  
+* ami-0ec1bc0046d6cf5c6
+* based upon the Metasploitable3 build
+* https://github.com/rapid7/metasploitable3
+* This image will be live until 20210701
+
+If you need AWS account consider using the service abine.com to create an anonymous account. AWS requires this data:
+* Name
+* Email
+* Phone
+* Address
+* CreditCard
+* To build the new account https://aws.amazon.com/resources/create-account/
+1. After AWS account is created
+1. Login
+1. Region us-west-1
+1. From Services EC2
+1. Images AMIs
+1. Search:
+1. Public Images
+1. Owner
+1. ami-0ec1bc0046d6cf5c6
+1. IF you are in the wrong region it will not show.
