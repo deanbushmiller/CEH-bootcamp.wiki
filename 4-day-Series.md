@@ -34,11 +34,17 @@
 * As a replacement free courses
 * https://www.tutorialspoint.com/metasploit/index.htm
 * https://www.offensive-security.com/metasploit-unleashed/
-If you have vmware or virtualbox / you need space & RAM
-https://sourceforge.net/projects/metasploitable/files/Metasploitable2/
+* If you have vmware or virtualbox / you need space & RAM
+1. https://sourceforge.net/projects/metasploitable/files/Metasploitable2/
+1. https://docs.rapid7.com/metasploit/metasploitable-2-exploitability-guide/
+* If you have AWS Account us my AMi remotely.
+1. https://github.com/deanbushmiller/CEH-bootcamp/wiki/LABS#until-20210701-if-you-want-an-aws-victim-lab-based-upon-metasploitable-3
+1. https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities
+
+
 
 ### 11
-*
+*just bettercap for hijacking
 
 ### 13
 *
