@@ -39,6 +39,13 @@
 1. https://docs.rapid7.com/metasploit/metasploitable-2-exploitability-guide/
 * If you have AWS Account us my AMi remotely.
 1. https://github.com/deanbushmiller/CEH-bootcamp/wiki/LABS#until-20210701-if-you-want-an-aws-victim-lab-based-upon-metasploitable-3
+> 1. NEW since video
+> 1. Set the Region to one of these closest to you : us-west-1 / eu-west-2 / ap-southeast-1
+> 1. From Services EC2
+> 1. Images AMIs
+> 1. Search: Public Images
+> 1. Owner : 613495877740
+
 1. https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities
 
 
