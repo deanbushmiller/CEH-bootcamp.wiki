@@ -51,7 +51,9 @@
 
 
 ### 11
-*just bettercap for hijacking
+* just bettercap for hijacking
+* https://doublepulsar.com/rdp-hijacking-how-to-hijack-rds-and-remoteapp-sessions-transparently-to-move-through-an-da2a1e73a5f6
+* https://matrix.org/blog/2019/05/08/post-mortem-and-remediations-for-apr-11-security-incident#ssh
 
 ### 13
 *
