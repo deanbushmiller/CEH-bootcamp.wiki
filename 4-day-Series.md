@@ -34,6 +34,8 @@
 * As a replacement free courses
 * https://www.tutorialspoint.com/metasploit/index.htm
 * https://www.offensive-security.com/metasploit-unleashed/
+If you have vmware or virtualbox / you need space & RAM
+https://sourceforge.net/projects/metasploitable/files/Metasploitable2/
 
 ### 11
 *
