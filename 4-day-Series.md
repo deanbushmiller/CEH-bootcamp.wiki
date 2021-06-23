@@ -56,8 +56,13 @@
 * https://matrix.org/blog/2019/05/08/post-mortem-and-remediations-for-apr-11-security-incident#ssh
 
 ### 13
-*
+* 
 ### 14
-*
+* OWASP top 10 https://owasp.org/www-project-top-ten/
+* CAPEC version of OWASP attacks https://capec.mitre.org/data/definitions/659.html
+* Zoom in https://owasp.org/www-community/attacks/csrf & https://capec.mitre.org/data/definitions/62.html
+* Testing for one https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/06-Session_Management_Testing/05-Testing_for_Cross_Site_Request_Forgery
+* Do your own https://code.google.com/archive/p/pinata-csrf-tool/
+
 ### 15
 *
