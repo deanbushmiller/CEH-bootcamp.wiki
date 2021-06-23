@@ -64,6 +64,7 @@
 * Testing for one https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/06-Session_Management_Testing/05-Testing_for_Cross_Site_Request_Forgery
 * Do your own https://code.google.com/archive/p/pinata-csrf-tool/
 * lab2.task4 PROCESS Reconn = wordpress site  |  Vuln research & Exploit build tool = use wpscan | Convince Admin to click file.
+* research destination https://packetstormsecurity.com/files/136735/
 
 ### 15
 *
