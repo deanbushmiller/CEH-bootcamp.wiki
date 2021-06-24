@@ -56,7 +56,7 @@
 * https://matrix.org/blog/2019/05/08/post-mortem-and-remediations-for-apr-11-security-incident#ssh
 
 ### 13
-* 
+* NSE list https://nmap.org/nsedoc/scripts/
 ### 14
 * OWASP top 10 https://owasp.org/www-project-top-ten/
 * CAPEC version of OWASP attacks https://capec.mitre.org/data/definitions/659.html
