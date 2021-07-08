@@ -20,12 +20,14 @@ To be clear you only have permission to do these actions and no more. Do not do 
 *  Q&A subject: 04.B #1 list 9 core services count. #2 What does this mean to you?
 
 ## 05 Vulnerability Assessment
-*  Open 05 mindmap navigate to 11.2.1 Review all 5 of these
-*  Map them to a CAPEC ID https://capec.mitre.org/about/index.html
-*  Report to the instructor:  which of these was or is the worst in your environment (your last job) Why?
+*  Time pressure is a real part of penetration testing- 
+*  Open CEH99 reading mindmap navigate to 2-05|Resources|Public|Evil Examples: open all 5 of these
+*  You have 5 minutes to review all 5 - make a determination: which of these was or is the worst in your environment (your last job)
+*  Advanced:  Map them to a CAPEC ID https://capec.mitre.org/about/index.html
 *  Advanced: https://enterprise-demo.portswigger.net/ for Wieners Widgets
 *   which can be fixed fastest and why - Q&A subject: 04.A
-* 
+## 07 None - demo or watch metasploit https://vimeo.com/504988333
+*  After class do this https://www.offensive-security.com/metasploit-unleashed/
 ## 08 Sniffing
 * Install wireshark https://www.wireshark.org/download.html
 * Download captures files from main page https://github.com/deanbushmiller/CEH-bootcamp/blob/master/Mod-08-SNIFF-STIM-RESP.zip 
