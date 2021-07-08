@@ -26,7 +26,8 @@ To be clear you only have permission to do these actions and no more. Do not do 
 *  Advanced:  Map them to a CAPEC ID https://capec.mitre.org/about/index.html
 *  Advanced: https://enterprise-demo.portswigger.net/ for Wieners Widgets
 *   which can be fixed fastest and why - Q&A subject: 04.A
-## 07 None - demo or watch metasploit https://vimeo.com/504988333
+## 07 Hack 
+*  Watch metasploit https://vimeo.com/504988333
 *  After class do this https://www.offensive-security.com/metasploit-unleashed/
 ## 08 Sniffing
 * Install wireshark https://www.wireshark.org/download.html
