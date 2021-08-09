@@ -146,15 +146,26 @@ https://www.hackthebox.eu/
 https://overthewire.org/wargames/
 
 http://certifiedhacker.com/ a real website with no instructions- great for recon stage. ( from eccouncil)
+## Class options
+* Rent: from ECC https://store.eccouncil.org/product/ilabs-ceh/ :Fast easy $199 learn for exam
+* Local Lab - You have vmware/or virtualbox Download AFTER class time: links are given at end of class day
+* AWS lab - You have a credit card and you know this will cost you
+
+### Local lab
+You will need to support your virtual infrastructure
+Set your IP addresses to internal for victims and bounce your Kali between private and public IPs when you need items from internet. 
+Required: Download kali & setup https://www.kali.org/get-kali/#kali-virtual-machines
+Option 1 use my victims
+Download my 2 victims URLs given in class and after class is over- the shared access goes away & they expire
+Option 2  build your own victims
+Follow https://github.com/rapid7/metasploitable3 2- 6 hours
 
 ### AWS victim lab based upon Metasploitable 3
-
 * The recording is here: https://vimeo.com/565808686
 * Using a public AWS  AMI image  
 * ami-0ec1bc0046d6cf5c6
-* based upon the Metasploitable3 build
-* https://github.com/rapid7/metasploitable3
-* This image will be live until 20210817
+* The WIN image will be live until 20210817
+* you still need KAlI see below
 
 ### If you need AWS account consider using the service abine.com to create an anonymous account. AWS requires this data:
 * Name
@@ -171,6 +182,7 @@ http://certifiedhacker.com/ a real website with no instructions- great for recon
 1. Search: Public Images
 1. ami-0ec1bc0046d6cf5c6
 1. IF you are in the wrong region it will not show.
+
 ### You will need a kali image
 * https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=kali
 * cost you more & you can get a gui preset for you if you choose Kali GUI Linux with Support by Techlatest.net
