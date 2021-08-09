@@ -147,13 +147,13 @@ https://overthewire.org/wargames/
 
 http://certifiedhacker.com/ a real website with no instructions- great for recon stage. ( from eccouncil)
 
-### UNTIL 20210701 if you want an AWS victim lab based upon Metasploitable 3
+### AWS victim lab based upon Metasploitable 3
 * The recording is here: https://vimeo.com/565808686
 * Using a public AWS  AMI image  
 * ami-0ec1bc0046d6cf5c6
 * based upon the Metasploitable3 build
 * https://github.com/rapid7/metasploitable3
-* This image will be live until 20210701
+* This image will be live until 20210817
 
 If you need AWS account consider using the service abine.com to create an anonymous account. AWS requires this data:
 * Name
