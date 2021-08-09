@@ -148,6 +148,7 @@ https://overthewire.org/wargames/
 http://certifiedhacker.com/ a real website with no instructions- great for recon stage. ( from eccouncil)
 
 ### AWS victim lab based upon Metasploitable 3
+
 * The recording is here: https://vimeo.com/565808686
 * Using a public AWS  AMI image  
 * ami-0ec1bc0046d6cf5c6
@@ -170,3 +171,15 @@ After AWS account is created
 1. Search: Public Images
 1. ami-0ec1bc0046d6cf5c6
 1. IF you are in the wrong region it will not show.
+You will need a kali image
+1. https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=kali
+1. cost you more & you can get a gui preset for you if you choose Kali GUI Linux with Support by Techlatest.net
+You will need the tools if you choose the first option 
+1. https://www.kali.org/docs/general-use/metapackages/
+Installing tools as you need them slows the lab process down.
+1. If you do not want to mess around: but realize the cost of storage: kali-linux-everything
+If you want to do your own install GUI
+1. Setting up RDP with Xfce https://www.kali.org/docs/general-use/xfce-with-rdp/
+Then you must fix your errors or hit cancel every time you login
+1. http://c-nergy.be/blog/?p=12043 
+
