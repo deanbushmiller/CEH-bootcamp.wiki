@@ -155,35 +155,11 @@ http://certifiedhacker.com/ a real website with no instructions- great for recon
 You will need to support your virtual infrastructure
 Set your IP addresses to internal for victims and bounce your Kali between private and public IPs when you need items from internet. 
 Required: Download kali & setup https://www.kali.org/get-kali/#kali-virtual-machines
-Option 1 use my victims
-Download my 2 victims URLs given in class and after class is over- the shared access goes away & they expire
-Option 2  build your own victims
-Follow https://github.com/rapid7/metasploitable3 2- 6 hours
+Build your own victims
+Follow https://github.com/rapid7/metasploitable3 2-6 hours
 
-### AWS victim lab based upon Metasploitable 3
-* The recording is here: https://vimeo.com/565808686
-* Using a public AWS  AMI image  
-* ami-0ec1bc0046d6cf5c6
-* The WIN image will be live until 20210817
-* you still need KAlI see below
 
-### If you need AWS account consider using the service abine.com to create an anonymous account. AWS requires this data:
-* Name
-* Email
-* Phone
-* Address
-* CreditCard
-* To build the new account go to  https://aws.amazon.com/resources/create-account/
-### After AWS account is created
-1. Login
-1. Set the Region: us-west-1
-1. From Services EC2
-1. Images AMIs
-1. Search: Public Images
-1. ami-0ec1bc0046d6cf5c6
-1. IF you are in the wrong region it will not show.
-
-### You will need a kali image
+### AWS has kali image
 * https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=kali
 * cost you more & you can get a gui preset for you if you choose Kali GUI Linux with Support by Techlatest.net
 * You will need the tools if you choose the first option 
@@ -193,5 +169,6 @@ Follow https://github.com/rapid7/metasploitable3 2- 6 hours
 * If you want to do your own install GUI
 * Setting up RDP with Xfce https://www.kali.org/docs/general-use/xfce-with-rdp/
 * Then you must fix your errors or hit cancel every time you login
-* http://c-nergy.be/blog/?p=12043 
+* http://c-nergy.be/blog/?p=12043
+* but then you need to move your victims to the cloud
 
