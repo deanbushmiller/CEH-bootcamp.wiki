@@ -21,7 +21,12 @@ To be clear you only have permission to do these actions and no more. Do not do 
 
 ## 05 Vulnerability Assessment
 *  Time pressure is a real part of penetration testing- 
-*  Open CEH99 reading mindmap navigate to 2-05|Resources|Public|Evil Examples: open all 5 of these links in separate tabs
+*  Open all 5 of these links in separate tabs
+1. CVE-2014-0160 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0160
+1. CVE-2014-6271 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-6271
+1. CVE-2015-1538 https://en.wikipedia.org/wiki/Stagefright_(bug)
+1. CVE-2014-3566 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-3566
+1. CVE-2015-3456 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-3456
 *  You are a defender making a risk assessment
 *  You have 5 minutes to review all 5 - make a determination: 
 *  Which of these was or is the worst in your environment (your last job)
