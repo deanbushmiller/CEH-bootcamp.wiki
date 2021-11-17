@@ -26,7 +26,9 @@ To be clear you only have permission to do these actions and no more. Do not do 
 1. CVE-2014-6271 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-6271
 1. CVE-2015-1538 https://en.wikipedia.org/wiki/Stagefright_(bug)
 1. CVE-2014-3566 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-3566
+> > ADV: https://sploitus.com/?query=POODLE#exploits
 1. CVE-2015-3456 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-3456
+> > ADV: https://cxsecurity.com/issue/WLB-2006010010
 *  You are a defender making a risk assessment
 *  You have 5 minutes to review all 5 - make a determination: 
 *  Which of these was or is the worst in your environment (your last job)
