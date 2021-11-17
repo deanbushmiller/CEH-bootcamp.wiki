@@ -21,11 +21,14 @@ To be clear you only have permission to do these actions and no more. Do not do 
 
 ## 05 Vulnerability Assessment
 *  Time pressure is a real part of penetration testing- 
-*  Open CEH99 reading mindmap navigate to 2-05|Resources|Public|Evil Examples: open all 5 of these
-*  You have 5 minutes to review all 5 - make a determination: which of these was or is the worst in your environment (your last job)
+*  Open CEH99 reading mindmap navigate to 2-05|Resources|Public|Evil Examples: open all 5 of these links in separate tabs
+*  You are a defender making a risk assessment
+*  You have 5 minutes to review all 5 - make a determination: 
+*  Which of these was or is the worst in your environment (your last job)
+*  After class in email--
 *  Advanced:  Map them to a CAPEC ID https://capec.mitre.org/about/index.html
 *  Advanced: https://enterprise-demo.portswigger.net/ for Wieners Widgets
-*   which can be fixed fastest and why - Q&A subject: 04.A
+
 ## 07 Hack 
 *  Watch metasploit https://vimeo.com/504988333
 *  After class do this https://www.offensive-security.com/metasploit-unleashed/
