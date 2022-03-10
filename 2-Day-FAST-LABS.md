@@ -44,6 +44,10 @@ To be clear you only have permission to do these actions and no more. Do not do 
 * Download captures files from main page https://github.com/deanbushmiller/CEH-bootcamp/blob/master/Mod-08-SNIFF-STIM-RESP.zip 
 * Think Stimulus / Response / Listen + Filter
 
+## Really great hacking lab on log4j
+* you can use Kali and a standard UBUN20 victim
+* https://www.hackingarticles.in/a-detailed-guide-on-log4j-penetration-testing/
+
 ## Extra labs or learning / links from 2 day  presentation
 * Footprinting Maltego- learning https://courses.maltego.com/courses/maltego-essentials-v1
 * Scanning Metasploit https://vimeo.com/505905232 Nmap Scanning https://vimeo.com/506615034
