@@ -83,5 +83,5 @@ Send them to yourself or me. But you might want to see deeper into the capture- 
 This is more on your own for advanced students:
 
 * https://support.f5.com/csp/article/K50557518
-or
+* or
 * https://www.trickster.dev/post/decrypting-your-own-https-traffic-with-wireshark/
