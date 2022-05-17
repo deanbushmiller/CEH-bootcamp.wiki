@@ -15,9 +15,12 @@ To be clear you only have permission to do these actions and no more. Do not do 
 * 
 ## 04 Enumeration
 * Go here https://nmap.org/nsedoc/scripts/
-*  you will get the index page listing all the nmap scripts
-*  use your browser's find tool to count the number of core services enumeration scripts
-*  Q&A subject: 04.B #1 list 9 core services count. #2 What does this mean to you?
+* you will get the index page listing all the nmap scripts
+* For class only do NetBIOS = SMB 
+* use your browser's find tool to count the number of core services enumeration scripts
+* if time - or if not after class send email or research SNMP/LDAP/SMTP/DNS/VoIP/NTP/RPC
+* email subject: 04
+* email body list 8 core services count. What does this mean to you?
 
 ## 05 Vulnerability Assessment
 *  Time pressure is a real part of penetration testing- 
