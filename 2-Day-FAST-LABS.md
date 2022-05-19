@@ -44,7 +44,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 *  After class do this https://www.offensive-security.com/metasploit-unleashed/
 ## 08 Sniffing
 * Install wireshark https://www.wireshark.org/download.html
-* Download captures files from main page https://github.com/deanbushmiller/CEH-bootcamp/blob/master/Mod-08-SNIFF-STIM-RESP.zip 
+* https://github.com/deanbushmiller/CEH-bootcamp/tree/master/4Day/LAB-Capture-pcapng/Day1-08
 * Think Stimulus / Response / Listen + Filter
 
 ## Really great hacking lab on log4j
