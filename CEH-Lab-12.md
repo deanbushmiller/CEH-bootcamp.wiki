@@ -30,10 +30,10 @@
 * 2 CPU
 * Private / connected
 2. Editing the vmx file https://kb.vmware.com/s/article/86207?lang=en_US&queryTerm=install%20windows%202022%20in%20fusion
-> > Before starting the GUI installation process. 
-> > Edit the vmx file for the newly created VM and add 
-> > managedVM.autoAddVTPM = "software"
-> > To see vmx file on MAC right click show package
+* > > Before starting the GUI installation process. 
+* > > Edit the vmx file for the newly created VM and add 
+* > > managedVM.autoAddVTPM = "software"
+* > > To see vmx file on MAC right click show package
 3. After editing & saving the vmx file, you need to restart Fusion/Workstation/Player.
 4. After restarting, start the Guest VM and let the installation process continue.
 5. GUI install starts
