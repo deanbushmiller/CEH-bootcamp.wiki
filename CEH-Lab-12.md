@@ -37,27 +37,27 @@
 3. After editing & saving the vmx file, you need to restart Fusion/Workstation/Player.
 4. After restarting, start the Guest VM and let the installation process continue.
 5. GUI install starts
-> > When you get to lets connect
-> > I do not have
-> > Continue with limited setup
-> > Name & password: this infrastructure setup account is not to be hacked.
+* > > When you get to lets connect
+* > > I do not have
+* > > Continue with limited setup
+* > > Name & password: this infrastructure setup account is not to be hacked.
 6. Turn off windows updates
-> > https://www.minitool.com/data-recovery/how-to-stop-windows-11-update.html
-> > type services.msc
-> > Disable the following
-> > Windows Update & set recovery 1st fail to take no action
+* > > https://www.minitool.com/data-recovery/how-to-stop-windows-11-update.html
+* > > type services.msc
+* > > Disable the following
+* > > Windows Update & set recovery 1st fail to take no action
 7. Disable Windows Firewall Windows 11
-> > Launch the Windows Settings.
-> > Click on Privacy & security -> Windows Security.
-> > Now select Open Windows Security.
-> > Click on Firewall & network protection > Public network.
-> > Select Public Network. ( repeat for all networks)
-> > Under the Microsoft Defender Firewall, click on the toggle-off button for all interfaces.
+* > > Launch the Windows Settings.
+* > > Click on Privacy & security -> Windows Security.
+* > > Now select Open Windows Security.
+* > > Click on Firewall & network protection > Public network.
+* > > Select Public Network. ( repeat for all networks)
+* > > Under the Microsoft Defender Firewall, click on the toggle-off button for all interfaces.
 8. Enable Remote Desktop on Windows 11
-> > Open Control Panel.
-> > Click on System and Security.
-> > Under the “System” section, click the Allow remote access option. ...
-> > Under the “Remote Desktop” section, select the Allow remote connections to this computer option. ...
-> > Click the Apply & OK button.
+* > > Open Control Panel.
+* > > Click on System and Security.
+* > > Under the “System” section, click the Allow remote access option. ...
+* > > Under the “Remote Desktop” section, select the Allow remote connections to this computer option. ...
+* > > Click the Apply & OK button.
 
 ### SOON other Install notes
