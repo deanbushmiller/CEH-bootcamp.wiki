@@ -75,7 +75,8 @@
 
 ### VIC-MOB-DRD-9r2 Android VM Install notes
 1. Use the vmdk or vdi https://www.osboxes.org/android-x86/ or the IOS from the file list ONLY 64 BIT
-2. Make a new machine edit the configuration
+2. Copy file into VIC-MOB-DRD-9r2 directory and choose make a copy (leave original in place until you get a successful boot test) 
+3. Make a new machine edit the configuration
 * KERNEL = Other Linux 4.x kernel 64bit
 * 2048 RAM
 * 30 GB Drive
@@ -85,5 +86,6 @@
 4. There is no real installation process.
 5. Login to test
 6. Shutdown
+7. Delete vmdk/vdi file
 
 ### SOON other Install notes
