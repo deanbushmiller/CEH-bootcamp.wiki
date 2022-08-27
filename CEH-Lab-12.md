@@ -88,4 +88,44 @@
 6. Shutdown
 7. Delete vmdk/vdi file
 
+### VIC-WIN-2k12r2 Install notes
+1. Use the vmdk & Change settings
+* 8192 RAM
+* 60 GB Drive
+* 2 CPU
+* Private / connected
+2. Starts at Boot with install questions
+* > > user name is fixed / password is not
+* > > login
+3. Turn off windows updates
+* > > open command prompt
+* > > type services.msc
+* > > Disable the following
+* > > Windows Update & set recovery 1st fail to take no action
+4. Disable Windows Firewall
+* > > https://www.faqforge.com/windows/turn-off-firewall-windows-server-2012-r2/
+* > > Click on Firewall & network protection > Public network.
+* > > Select Public Network. ( repeat for all networks)
+* > > Under the Microsoft Defender Firewall, click on the toggle-off button for all interfaces.
+5. Enable Remote Desktop
+* > > Logon to Windows Server as a local administrator
+* > > Open Server Manager from Start Screen.
+* > > In the left pane of Server Manager, click Local Server.
+* > > In the Properties section of the right pane see the status of Remote Desktop, which is disabled by default.
+* > > Click on the status to change it to Enabled.
+* > > The Systems Properties dialog opens on the Remote tab. 
+* > > Under Remote Desktop in the Systems Properties dialog, select Allow remote connections to this computer and click OK.
+* > > Click Select users
+* > > Type Guest and check
+* > > Click the Apply & OK button.
+6. Install another browser
+* > > Change the vmware network to shared or NAT to get internet access
+7. Update powershell version to 5.1
+* > > open browser
+* > > Search for Windows Management Framework 5.1
+* > > Download Win8.1andW2K12R2-kb3191564-x64.msu
+* > > Install & Reboot
+* > > open powershell and verify the version
+8. Shutdown
+
 ### SOON other Install notes
