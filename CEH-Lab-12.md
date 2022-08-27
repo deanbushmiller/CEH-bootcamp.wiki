@@ -60,4 +60,17 @@
 * > > Under the “Remote Desktop” section, select the Allow remote connections to this computer option. ...
 * > > Click the Apply & OK button.
 
+### VIC-WIN-11 VM Install notes
+1. watch 4 minute video https://vimeo.com/743766459
+2. Use the Easy install set display name and account name in lower case
+3. Edit the configuration.
+* Standard ISO install & Change settings
+* 4096 RAM (if you are limited on RAM 2048)
+* 30 GB Drive
+* 2 CPU
+* Private / connected
+4. After restarting the installation process will continue on its own.
+5. Login to test
+6. Shutdown
+
 ### SOON other Install notes
