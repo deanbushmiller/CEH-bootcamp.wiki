@@ -1,13 +1,16 @@
 # CLASS PROCESS
 ## At the beginning of each day:
-1. Open [STU-CEH00-4day-20210608.html.zip](https://github.com/deanbushmiller/CEH-bootcamp/blob/master/STU-CEH00-4day-20210608.html.zip) (you only need to do this once)
-1. Open KALI
+1. Open your mindmap for each section
+1. Open KALI  (after first day)
 
 ## For each module/ part of class:
 
-1. Open the file 4-dayCEH11-Topic-Mindmaps-20210609.pdf from O' resource section
+1. Open the file 4-dayCEH11-Topic-Mindmaps-20210609.pdf from O' resource section or this github
 1. Open the lab from [LAB-Overview-PDFs](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Overview-PDFs)
-1. Open packet capture & txt files from correct folder that matches the module # [LAB-Capture-pcapng](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Capture-pcapng) NOTE if you have wireshark installed the browser should prompt you to open the file
+1. Open packet capture & txt files from one of these:
+* [LAB-Capture-pcapng](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Capture-pcapng) 
+* Cloudshark links provided in class (no local software is required)
+* S# shares  provided in class
 
 ## Notes for each section
 
@@ -15,6 +18,7 @@
 * learning how to learn the basics: phases, tools, labs, and interacting with the instructor.
 
 ### 02
+* You will use only a browser and the scope given in class
 * Footprinting is the ECC word for Reconnaissance
 * Fingerprinting is the Nmap term for identification of the the O.S. and service version
 
