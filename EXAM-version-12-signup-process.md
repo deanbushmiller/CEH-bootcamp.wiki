@@ -1,3 +1,8 @@
+### Version 11 ? 12 13....
+As of 20220907 There is a new version of courseware for SALE- there is NO new exam version. If you buy $2200 course you get lab and unlimited retakes. At $1100 per exam attempt, this might be an option.
+
+### If you do the work to prepare and only want to spend $1100
+
 To sign up for the exam you must follow the ECCouncil process exactly. This process is intentionally cumbersome and scary in order to convince you to spend money, more money. I have completed it 4 times. The term for this process is "challenging an EC-Council certification Exam."
 
 0. If you do not have 2 years experience, a CV stating 2 years experience, a state issued identification, and a job where your superior will vouch for those 2 years- STOP.
