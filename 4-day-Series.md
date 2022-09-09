@@ -20,9 +20,14 @@
 ### 02
 * You will use only a browser and the scope given in class
 * Footprinting is the ECC word for Reconnaissance
-* Fingerprinting is the Nmap term for identification of the the O.S. and service version
+* Collect data from external sources
+* Document using your copy of https://docs.google.com/spreadsheets/d/1YprfmzROSUkqpAfGRdNfcSO8mM0FarOXRJ6gg8rVGdg/edit#gid=0
+* Generate a password list + a user list = make txt files, install seclist into kali
+* Brute force using Instructor password list against 2 AWS host for each service in enumeration
+* Capture new account logins and test standard interfaces
 
 ### 04
+* Fingerprinting is the Nmap term for identification of the the O.S. and service version (Not footprinting)
 * Nmap tells on its self There are some packet filtering products that block requests using Nmap's default HTTP user agent. You can use a different user agent value by setting the argument http.useragent: https://www.oreilly.com/library/view/nmap-network-exploration/9781786467454/62ae3cc1-af7b-4046-89c1-a6eaa6c0b759.xhtml
 
 ### 08
