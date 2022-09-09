@@ -26,7 +26,7 @@
 * Brute force using Instructor password list against 2 AWS host for each service in enumeration
 * Capture new account logins and test standard interfaces
 
-### 04
+### 03
 * Fingerprinting is the Nmap term for identification of the the O.S. and service version (Not footprinting)
 * Nmap tells on its self There are some packet filtering products that block requests using Nmap's default HTTP user agent. You can use a different user agent value by setting the argument http.useragent: https://www.oreilly.com/library/view/nmap-network-exploration/9781786467454/62ae3cc1-af7b-4046-89c1-a6eaa6c0b759.xhtml
 
