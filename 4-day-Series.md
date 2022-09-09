@@ -10,7 +10,7 @@
 1. Open packet capture & txt files from one of these:
 * [LAB-Capture-pcapng](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Capture-pcapng) 
 * Cloudshark links provided in class (no local software is required)
-* S# shares  provided in class
+* S3 shares provided in class
 
 ## Notes for each section
 
