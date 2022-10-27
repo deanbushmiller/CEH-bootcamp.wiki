@@ -25,7 +25,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 * run nse scripts against victims
 
 ## 05 Vulnerability Assessment
-###  IN class
+###  In class watch - After class - send email results
 *  Time pressure is a real part of penetration testing- 
 *  Open all 5 of these links in separate tabs
 1. CVE-2014-0160 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0160
