@@ -9,7 +9,7 @@
 ## For each module/ part of class:
 1. Go to this page in Kali
 1. Open packet capture & txt files
-* [LAB-Capture-pcapng](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Capture-pcapng) 
+* [LAB-Capture-pcapng](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/4Day/LAB-Capture-pcapng) 
 
 
 ## Notes for each section
