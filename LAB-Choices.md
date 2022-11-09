@@ -1,4 +1,11 @@
-# You have to make a decision about your lab setup: Professional or Certification seeker.<br>
+# options
+1. Certification only or Professional setup
+1. Certification BUY from ECC
+1. Certification DIY (2 flavors)
+> Cloud - AWS (This is what we use in O'Reilly class(
+> Local Virtual - VMware / Oracle Virtual Box
+
+## You have to make a decision about your lab setup: Professional or Certification seeker.<br>
 <br><b>Certification seekers have few choices:</b>
 <br> Sign up for lab environments that will complete all of the exam objectives. ECC charges $200 for the most complete 40 hours of continuous lab. https://store.eccouncil.org/product/ilabs-ceh/ There are other labs out there, not as good.  The amount of money you spend is directly proportional to the number of labs that you will receive and the completeness of the environment. ECCouncil's vendor support this lab environment much better than all of the others. Completeness, speed of support, and quality are the metrics you care about.
 
