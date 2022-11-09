@@ -1,34 +1,52 @@
 # CLASS PROCESS
+## Build your lab on first day
+1. See readme page of this github
 ## At the beginning of each day:
 1. Open your mindmap for each section
-1. Open KALI  (after first day)
+1. Start machines KALI, 2 Victims & Guacamole if on AWS
+1. If you are using Guac on AWS - the IP address may change & you will need to add security exception to browser
 
 ## For each module/ part of class:
-
-1. Open the file 4-dayCEH11-Topic-Mindmaps-20210609.pdf from O' resource section or this github
-1. Open the lab from [LAB-Overview-PDFs](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Overview-PDFs)
-1. Open packet capture & txt files from one of these:
+1. Go to this page in Kali
+1. Open packet capture & txt files
 * [LAB-Capture-pcapng](https://github.com/deanbushmiller/CEH-bootcamp/tree/master/LAB-Capture-pcapng) 
-* Cloudshark links provided in class (no local software is required)
-* S3 shares provided in class
+
 
 ## Notes for each section
 
 ### 01
 * learning how to learn the basics: phases, tools, labs, and interacting with the instructor.
+* Scope Phase 1
+1. Data collection from interview and live site (no scanning against live site)
+1. Details in class
+1. You may start as soon as you agree to terms in chat 
 
 ### 02
-* You will use only a browser and the scope given in class
-* Footprinting is the ECC word for Reconnaissance
-* Collect data from external sources
 * Document using your copy of https://docs.google.com/spreadsheets/d/1YprfmzROSUkqpAfGRdNfcSO8mM0FarOXRJ6gg8rVGdg/edit#gid=0
-* Generate a password list + a user list = make txt files, install seclist into kali
-* Brute force using Instructor password list against 2 AWS host for each service in enumeration
-* Capture new account logins and test standard interfaces
+* You will use only a browser and the scope given in class
+* In Kali if you can
+* Footprinting is the ECC word for Scope of network reconnaissance
+* Collect data from external sources
+* Locate job listing details
+* Locate User list, names, email
+* Locate support page and links to support, follow links
+* Collect default password possibles
+* Test basic password recipes - DO NOT BRUTE FORCE (3 guesses max)
+## DAY 2 Scope Phase 2
+> * Generate a password list + a user list = make txt files, install seclist
+> * Brute force ONLY using Instructor password list against 2 AWS host for each service in enumeration
+> * Capture new account logins and test standard interfaces
 
 ### 03
-* Fingerprinting is the Nmap term for identification of the the O.S. and service version (Not footprinting)
-* Nmap tells on its self There are some packet filtering products that block requests using Nmap's default HTTP user agent. You can use a different user agent value by setting the argument http.useragent: https://www.oreilly.com/library/view/nmap-network-exploration/9781786467454/62ae3cc1-af7b-4046-89c1-a6eaa6c0b759.xhtml
+* Fingerprinting is the Nmap term for identification of the the O.S. and service version 
+* Pro tip Nmap tells on its self 
+> There are some packet filtering products that block requests using Nmap's default HTTP user agent. You can use a different user agent value by setting the argument http.useragent: 
+> To set the user agent in your NSE script, you can pass the header field, as follows:
+> > options = {header={}} 
+> > options['header']['User-Agent'] = "Mozilla/9.1 (compatible; Windows    
+> > NT 5.0 build 1420;)" 
+> > local req = http.get(host, port, uri, options)
+https://www.oreilly.com/library/view/nmap-network-exploration/9781786467454/62ae3cc1-af7b-4046-89c1-a6eaa6c0b759.xhtml
 
 ### 08
 * Why is it out of order? (it matches the ECC lab numbering) You need a foundation on packets and Wireshark to make the most of the course and labs.
