@@ -1,15 +1,14 @@
 # options
-1. Certification only or Professional setup
+1. Professional setup
 1. Certification BUY from ECC
 1. Certification DIY (2 flavors)
 > Cloud - AWS (This is what we use in O'Reilly class)<br>
 > Local Virtual - VMware / Oracle Virtual Box
 
 ## You have to make a decision about your lab setup: Professional or Certification seeker.<br>
-<br><b>Certification seekers have few choices:</b>
+### Certification BUY from ECC
 <br> Sign up for lab environments that will complete all of the exam objectives. ECC charges $200 for the most complete 40 hours of continuous lab. https://store.eccouncil.org/product/ilabs-ceh/ There are other labs out there, not as good.  The amount of money you spend is directly proportional to the number of labs that you will receive and the completeness of the environment. ECCouncil's vendor support this lab environment much better than all of the others. Completeness, speed of support, and quality are the metrics you care about.
-
-## LABS from ECC that you should NOT do:## 
+<br> LABS from ECC that you should NOT do:
 <br> Most of the time the labs are good at what they do: They teach the ECC way...every once in a while, ah no.
 * MOD06- system hacking
 * Lab 3 - these tools do not work as you expect
@@ -22,10 +21,14 @@
 * If you do not know why read this:
 * https://www.zdnet.com/article/avast-no-plans-to-discontinue-ccleaner-following-second-hack-in-two-years/
 
+### Certification DIY (2 flavors)
+#### Cloud - AWS (This is what we use in O'Reilly class)
+* currently on the front page of site
+#### Local Virtual - VMware / Oracle Virtual Box
+* the old way
 
-
-
-## The rest of this discussion is for professionals who want direction
+## Professional setup
+### The rest of this discussion is for professionals who want direction
 
 <br><b>Professionals have many choices:</b>
 <br>Time, money, and convenience are inputs to your professional setup choices. You cannot skimp on software and hardware of the testing environment because it must be very close to the real environment. We do not practice on our clients without practicing in our personal lab. This set up below is based upon 20 years of experience. Variations on this setup cost more time than they are worth. Build your own, support your own. To be clear: there is no support or troubleshooting by your instructor - if you need that see Certification seeker above.
