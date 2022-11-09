@@ -25,7 +25,7 @@
 #### Cloud - AWS (This is what we use in O'Reilly class)
 * currently on the front page of site
 #### Local Virtual - VMware / Oracle Virtual Box
-* the old way
+[* the old way](https://github.com/deanbushmiller/CEH-bootcamp/wiki/CEH-LAB-local-old-way#old-way-4-days-student-links-to-files-stored-on-aws-update)
 
 ## Professional setup
 ### The rest of this discussion is for professionals who want direction
