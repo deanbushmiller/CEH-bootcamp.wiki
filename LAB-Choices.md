@@ -2,8 +2,8 @@
 1. Certification only or Professional setup
 1. Certification BUY from ECC
 1. Certification DIY (2 flavors)
-2. Cloud - AWS (This is what we use in O'Reilly class)
-2. Local Virtual - VMware / Oracle Virtual Box
+> 2. Cloud - AWS (This is what we use in O'Reilly class)
+> 2. Local Virtual - VMware / Oracle Virtual Box
 
 ## You have to make a decision about your lab setup: Professional or Certification seeker.<br>
 <br><b>Certification seekers have few choices:</b>
