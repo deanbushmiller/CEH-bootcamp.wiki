@@ -41,20 +41,12 @@
 * Fingerprinting is the Nmap term for identification of the the O.S. and service version 
 
 
-## Load Kali 
-* Load user list into Kali with wget https://ceh-v11-20220609.s3.amazonaws.com/expsecusers.txt
-* cat expsecusers.txt 
-## Load password list into Kali
-* https://www.kali.org/tools/seclists/
-# Homework: test lab setup & shutdown machine after testing
+## Load Kali & open command prompt
 ## Scan, Collect & Document what services are we running on victims?
 * Victim IP addresses: 10.0.0.10 & 10.0.0.21 (2)
 * Using Metasploit and Nmap together as a scanner
 
-* IN KALI
-* 	@ $
-* 		bash
-* this is an insecure shortcut for production systems
+* IN KALI 
 * 		sudo -i
 * 	@ root
 * 		msfconsole
@@ -70,15 +62,27 @@
 * IN KALI
 * 	@ msf6>
 * 		exit
+* we know what services are running and where we can apply password brute force
 * !!!done!!!
-### Upload large password lists & expsec possible user list
+### use accounts from Recon phase against open services
+* Load user list (you may have collected these - but this is a short cut)
+@ command line
+wget https://ceh-v11-20220609.s3.amazonaws.com/expsecusers.txt
+* cat expsecusers.txt
+## Load password list into Kali
+* start with generic ( you will not use these list - because they take too much time out of class)
+* 
+
+## Upload large password lists & expsec possible user list
 * IN KALI
 * 	@ root
 * 		apt -y install seclists
 * 		seclists -h
-* Upload expsec possible user list & custom password list
-* Shortcut: I put cleaned expsec (this takes planning & process)
-* User list on AWS S3
+
+## Load password list into Kali
+* https://www.kali.org/tools/seclists/
+* Upload custom password list
+* Shortcut: I put cleaned expsec user list on AWS S3
 * ` Using wget & moving into correct directory
 * IN KALI
 * 	@ root
@@ -103,8 +107,12 @@
 * verify if you are in /usr/share/seclist (see 2 target files above)
 * 		ls
 * Use 1 famous list of passwords & a custom list
-* How long does first take?
+* 
 * 		hydra -L ./Usernames/expsecusers.txt  -P ./Passwords/xato-net-10-million-passwords-100.txt -M targetsFTP.txt ftp
+* How long does first take?
+* what if this was 100,000 or more? 
+* You like watching paint dry?
+* Use the custom list to speed this up
 * 		hydra -L ./Usernames/expsecusers.txt  -P ./Passwords/expsec-passwords.txt -M targetsFTP.txt ftp	
 * 		hydra -L ./Usernames/expsecusers.txt  -P ./Passwords/expsec-passwords.txt -M targetsSSH.txt ssh		
 * Who do we get?
@@ -113,7 +121,9 @@
 * 	Copy output to Vulnerabilities 1 tab (still unconfirmed)
 * 	Reformat
 * !!!done!!!	
-
+### AFTER CLASS Install https://www.kali.org/tools/gvm/#openvas
+* no help , no instructions
+* Do a scan screenshot results and Send to instructor email
 
 ### 08
 * Why is it out of order? (it matches the ECC lab numbering) You need a foundation on packets and Wireshark to make the most of the course and labs.
