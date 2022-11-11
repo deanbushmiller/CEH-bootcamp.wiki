@@ -150,6 +150,9 @@ Identify other tools in KALI Applications vulnerabilities section that will help
 * Do a scan against both victims
 * screenshot results and send to instructor email
 
+#### if you need help or want to do nessus instead.
+https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Metasploit_Guide_Youll_Ever.pdf
+
 
 ### 09 Social engineering
 * must watch  video after class
@@ -165,17 +168,6 @@ Identify other tools in KALI Applications vulnerabilities section that will help
 * If you have vmware or virtualbox / you need space & RAM
 1. https://sourceforge.net/projects/metasploitable/files/Metasploitable2/
 1. https://docs.rapid7.com/metasploit/metasploitable-2-exploitability-guide/
-* If you have AWS Account us my AMi remotely.
-1. https://github.com/deanbushmiller/CEH-bootcamp/wiki/LABS#until-20210701-if-you-want-an-aws-victim-lab-based-upon-metasploitable-3
-> 1. NEW since video
-> 1. Set the Region to one of these closest to you : us-west-1 / eu-west-2 / ap-southeast-1
-> 1. From Services EC2
-> 1. Images AMIs
-> 1. Search: Public Images
-> 1. Owner : 613495877740
-
-1. https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities
-
 
 
 ### 11
@@ -196,3 +188,12 @@ Identify other tools in KALI Applications vulnerabilities section that will help
 
 ### 15
 * https://meyerweb.com/eric/tools/dencoder/
+
+### Post class work review 
+1. https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities
+1. Use these hints to process and document each vuln in your sheet and submit to the instructor.
+1. step by step other metasploitable3
+> https://www.thomaslaurenson.com/tags/metasploitable-3/
+> https://finnlestrange.tech/windows/Metasploitable-3-Walkthrough/
+> https://www.hackingarticles.in/?s=Metasploitable+3
+
