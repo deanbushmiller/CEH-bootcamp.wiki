@@ -150,7 +150,11 @@ Identify other tools in KALI Applications vulnerabilities section that will help
 * Do a scan against both victims
 * screenshot results and send to instructor email
 
-#### if you need help or want to do nessus instead.
+#### if you need help or want to do Nessus instead.
+Lots of adjustments made by you.
+https://www.tenable.com/try
+7 day trial
+This link has a mix of instructions for virtual machines and metasploitable2 to that will work in some instances for metasploitable3
 https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Metasploit_Guide_Youll_Ever.pdf
 
 
