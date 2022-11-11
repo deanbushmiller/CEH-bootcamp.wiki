@@ -121,18 +121,32 @@ wget https://ceh-v11-20220609.s3.amazonaws.com/expsecusers.txt
 * 	Copy output to Vulnerabilities 1 tab (still unconfirmed)
 * 	Reformat
 * !!!done!!!	
-### AFTER CLASS Install https://www.kali.org/tools/gvm/#openvas
-* no help , no instructions
-* Do a scan screenshot results and Send to instructor email
 
-### 08
-* Why is it out of order? (it matches the ECC lab numbering) You need a foundation on packets and Wireshark to make the most of the course and labs.
+### 04 Enumeration
 
-### 04
-* NTP: DDOS reading https://www.cloudflare.com/learning/ddos/ntp-amplification-ddos-attack/
 
-### 05
+
+
+
+### 05 Vuln Scan - manual
+* Nmap NSE directed at specific known services
+* collect service version in documentation sheet
 * 
+* research in 
+
+
+#### AFTER CLASS Install https://www.kali.org/tools/gvm/#openvas
+* no help , no instructions
+* Do a scan against both victims
+* screenshot results and send to instructor email
+
+
+### 09 Social engineering
+* must watch  video after class
+* send email to agree to terms
+
+
+
 
 ### 06
 * As a replacement free courses
