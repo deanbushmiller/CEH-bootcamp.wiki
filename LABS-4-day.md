@@ -124,15 +124,30 @@ wget https://ceh-v11-20220609.s3.amazonaws.com/expsecusers.txt
 
 ### 04 Enumeration
 
+DNS enumeration
+dnsenum for expsec.us
+
+SMB enumeration
+enum4linux for both .10 & .21
+
+
+
+
+
+
 
 
 
 
 ### 05 Vuln Scan - manual
 * Nmap NSE directed at specific known services
-* collect service version in documentation sheet
-* 
-* research in 
+
+* if you are new https://nmap.org/presentations/BHDC10/ watch
+* research https://nmap.org/book/nse.html
+
+* nmap -A -T4 10.0.0.10
+* nmap -A -T4 10.0.0.21
+* Review section HOST script results section
 
 
 #### AFTER CLASS Install https://www.kali.org/tools/gvm/#openvas
