@@ -248,9 +248,10 @@ https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Meta
 * lab2.task4 PROCESS Reconn = wordpress site  |  Vuln research & Exploit build tool = use wpscan | Convince Admin to click file.
 * research destination https://packetstormsecurity.com/files/136735/
 
-### 15
-
-* https://meyerweb.com/eric/tools/dencoder/
+### 15 there is one SQLi lab in WEbGoat
+* You want more SQL injection? - I defer to Raj Chandel
+* https://www.hackingarticles.in/set-sqli-lab-kali/
+* this like webgoat for SQLi
 
 ### Post class work review 
 1. https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities
