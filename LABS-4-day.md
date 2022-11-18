@@ -208,9 +208,11 @@ https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Meta
 * https://doublepulsar.com/rdp-hijacking-how-to-hijack-rds-and-remoteapp-sessions-transparently-to-move-through-an-da2a1e73a5f6
 * https://matrix.org/blog/2019/05/08/post-mortem-and-remediations-for-apr-11-security-incident#ssh
 
-### 13
-* NSE list https://nmap.org/nsedoc/scripts/
-### 14
+### 13 (lab requires 1-2 hours)
+* Exploiting ManageEngine Desktop Central 9 and Apache Tomcat
+* from https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/LAB-AFTER%20Class/Sharma-CEH-Lab-metaspl3.pdf
+* page 4-8
+### 14 (build takes 20 minutes, LABS 20-40 minutes each - there are 8)
 1. Build webgoat on kali
 * ON Kali - open this page so that cut and paste is easy.
 1. apt update
@@ -247,6 +249,7 @@ https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Meta
 * research destination https://packetstormsecurity.com/files/136735/
 
 ### 15
+
 * https://meyerweb.com/eric/tools/dencoder/
 
 ### Post class work review 
