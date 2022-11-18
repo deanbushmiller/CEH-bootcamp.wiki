@@ -213,8 +213,9 @@ https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Meta
 * from https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/LAB-AFTER%20Class/Sharma-CEH-Lab-metaspl3.pdf
 * page 4-8
 ### 14 (build takes 20 minutes, LABS 20-40 minutes each - there are 8)
-1. Build webgoat on kali
+* Build WebGoat & WebWolf ( as new version come out check /releases and adjust the command)
 * ON Kali - open this page so that cut and paste is easy.
+* it is unclear when the --fix-broken is necessary
 1. apt update
 1. apt --fix-broken install
 1. sudo apt-get install default-jre
@@ -222,6 +223,7 @@ https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Meta
 1. apt --fix-broken install
 1. sudo update-alternatives --config java
 1. wget https://github.com/WebGoat/WebGoat/releases/download/v8.2.2/webgoat-server-8.2.2.jar
+1. wget https://github.com/WebGoat/WebGoat/releases/download/v8.2.2/webwolf-8.2.2.jar
 1. java -Dfile.encoding=UTF-8 -Dwebgoat.port=8080 -Dwebwolf.port=9090 -jar webgoat-server-8.2.2.jar
 1. http://localhost:8080/WebGoat/login
 1. Create a user kali123 / kali123
