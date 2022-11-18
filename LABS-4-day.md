@@ -225,6 +225,8 @@ https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Meta
 1. java -Dfile.encoding=UTF-8 -Dwebgoat.port=8080 -Dwebwolf.port=9090 -jar webgoat-server-8.2.2.jar
 1. http://localhost:8080/WebGoat/login
 1. Create a user kali123 / kali123
+* The java command window must stay open to keep WebGoat running
+* If you want to restart later, you were root, i.e. sudo -i, you can use history to recall the java command, & !## to execute it
 * Read https://www.zaproxy.org/getting-started/
 * Install ZAP
 1. sudo apt install zaproxy
