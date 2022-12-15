@@ -39,11 +39,9 @@ To be clear you only have permission to do these actions and no more. Do not do 
 *  You have 5 minutes to review all 5 - make a determination: 
 *  Which of these was or is the worst in your environment (your last job)
 ###  After class 
-* research all vuln services for victims
-* Document all CVE's links 
-* Advanced link to CAPEC 
+* Attend 2 DAY CASP for real vulnerability analysis process
 
-## 07 Hack 
+## 06 Hack 
 * Rerun nmap in metasploit
 * Using Metasploit and Nmap together as a scanner
 
@@ -148,6 +146,8 @@ To be clear you only have permission to do these actions and no more. Do not do 
 * returned message: Exploit completed, but no session was created.
 * !!!done!!! 
 
+## 07 Malware
+* Only discussion
 
 ## 08 Sniffing
 * Install wireshark https://www.wireshark.org/download.html
