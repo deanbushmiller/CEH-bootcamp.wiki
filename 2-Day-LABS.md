@@ -21,7 +21,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 * Based upon services offered in AWS
 * Go here https://nmap.org/nsedoc/scripts/
 * You will get the index page listing all the nmap scripts
-* Identify and document relevant scripts
+* Identify and document relevant scripts using browser search as a counting mechanism 
 * In class - post in mentimeter count # of scripts related to web services
 * After class - run relevant nse scripts against victims
 * helper nmap cheatsheet
