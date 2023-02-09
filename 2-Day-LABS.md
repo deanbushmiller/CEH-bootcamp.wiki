@@ -22,7 +22,10 @@ To be clear you only have permission to do these actions and no more. Do not do 
 * Go here https://nmap.org/nsedoc/scripts/
 * You will get the index page listing all the nmap scripts
 * Identify and document relevant scripts
-* run nse scripts against victims
+* In class - post in mentimeter count # of scripts related to web services
+* After class - run relevant nse scripts against victims
+* helper nmap cheatsheet
+* https://www.stationx.net/nmap-cheat-sheet/
 
 ## 05 Vulnerability Assessment
 ###  In class watch - After class - send email results
