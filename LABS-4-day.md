@@ -213,6 +213,12 @@ https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/The_Easiest_Meta
 * from https://github.com/deanbushmiller/CEH-bootcamp/blob/master/4Day/LAB-AFTER%20Class/Sharma-CEH-Lab-metaspl3.pdf
 * page 4-8
 ### 14 (build takes 20 minutes, LABS 20-40 minutes each - there are 8)
+* Recon original site expsec.us & against internal VICTIMS 
+* Using ssllabs.com or testssl.sh on kali https://www.kali.org/tools/testssl.sh/
+* look up attacks - one hint POODLE (SSLv3) a client-side vulnerability
+* exploit https://github.com/mpgn/poodle-PoC#3-the-poodle-exploitpy-file
+
+#### For full practice lab of exploits
 * Build WebGoat & WebWolf ( as new version come out check /releases and adjust the command)
 * ON Kali - open this page so that cut and paste is easy.
 * it is unclear when the --fix-broken is necessary
