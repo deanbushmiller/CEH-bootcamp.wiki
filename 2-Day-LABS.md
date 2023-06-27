@@ -15,6 +15,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 ## 03 Scanning
 * ON AWS lab: victims 10.0.0.10 & 10.0.0.21
 * Nmap
+* need help? https://www.stationx.net/nmap-cheat-sheet/
 * Document all
 
 ## 04 Enumeration
