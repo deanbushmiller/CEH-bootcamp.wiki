@@ -1,4 +1,5 @@
 # In no particular order 
+* Please email me and confirm
 ## Get your lab setup. 
 ### Know how to build up, tear down, and delete to keep costs low.
 * https://github.com/deanbushmiller/CEH-bootcamp
@@ -16,4 +17,4 @@
 * https://learning.oreilly.com/live-events/-/0636920089313/
 ### Write all your notecards.
 ### Sign up for the quizzer:
-* https://docs.google.com/forms/d/e/1FAIpQLSenVrYt3vvzBEJqrbhvdePI1cOgd4bAdr5qLWxk6WRBdaGsPg/viewform
+* get the link in class or via email - I cannot post it here
