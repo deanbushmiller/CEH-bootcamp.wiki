@@ -1,13 +1,8 @@
 # Large or small setup
-* ECcouncil has a new lab setup for version 12
+* ECcouncil has a new lab setup for version 13
 * This setup is much more costly in terms of local machine requirements (700GB/ 12CPUs / 32GB RAM)
-* I will build an AWS version in the future; it will cost $.30 to $.75 per hour plus storage costs.
-* The older version that we use in class will work fine for exam purposes with one addition (later see CEH11+ATT&CK)
-
-## But... I want the new shinny
-* So let's work it out
-* Read the list of files for download & configurations:  https://docs.google.com/spreadsheets/d/1Gj84MNV-BHKRG9jj0lHQPy6JddMQ0yVQsKb-P7376NM/
-* Do installs and your own administration; it will teach you how others do short cuts. You can hack shortcuts.
+* I will build an AWS version in the future; it will cost $2.30 to $4.75 per hour plus storage costs.
+* The older version that we use in class works fine for exam purposes. 
 
 ## Rules
 1. No support from me on your lab installs
