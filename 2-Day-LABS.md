@@ -13,8 +13,7 @@ To be clear you only have permission to do these actions and no more. Do not do 
 *  Optional for Advanced students (no hints): footprint this site www.certifiedhacker.com & document in separate sheet.
 
 ## 03 Scanning
-* REQUIRES YOUR LAB TO BE RUNNING
-* ON AWS lab: victims 10.0.0.10 & 10.0.0.21
+* Scanner outputs https://github.com/deanbushmiller/CEH-bootcamp/tree/master/Scanoutputs
 * Nmap
 * need help? https://www.stationx.net/nmap-cheat-sheet/
 * Document all
