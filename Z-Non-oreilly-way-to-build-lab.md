@@ -55,13 +55,13 @@ Dean Bushmiller is hosting public AMIs in the us-east-1 region in AWS, which you
 3. Run the following 4 commands to copy the public AMI's into your account
 
 
-`aws ec2 copy-image --name EXP-KALI-CTF --source-image-id ami-044c72fea0d5a1501 --source-region us-east-1`
+`aws ec2 copy-image --name EXP-KALI-CTF --source-image-id ami-02849c895fb42eca9 --source-region us-east-1`
 
-`aws ec2 copy-image --name EXP-INFRA-GUAC --source-image-id ami-07a1ea255ba1a9bfe --source-region us-east-1`
+`aws ec2 copy-image --name EXP-INFRA-GUAC --source-image-id ami-00affb5883538d89 --source-region us-east-1`
 
-`aws ec2 copy-image --name EXP-NIX-CTF --source-image-id ami-0bf7ac8fcd3597034 --source-region us-east-1`
+`aws ec2 copy-image --name EXP-NIX-CTF --source-image-id ami-027c722f35ad42048 --source-region us-east-1`
 
-`aws ec2 copy-image --name EXP-WIN-CTF --source-image-id ami-0a07faed3e839833e --source-region us-east-1`
+`aws ec2 copy-image --name EXP-WIN-CTF --source-image-id ami-032c4ceacde8a3744 --source-region us-east-1`
 
 
 Copy the names to text editor
