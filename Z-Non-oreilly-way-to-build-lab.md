@@ -66,11 +66,6 @@ Dean Bushmiller is hosting public AMIs in the us-east-1 region in AWS, which you
 
 Copy the names to text editor
 
-OR ADVANCED TRICK: you can run all three at once by adding a space && space between them. If you use an editor without line wrap this will BREAK.
-
-> `aws ec2 copy-image --name EXP-INFRA-GUAC --source-image-id ami-07a1ea255ba1a9bfe --source-region us-east-1 && aws ec2 copy-image --name EXP-KALI-CTF --source-image-id ami-044c72fea0d5a1501 --source-region us-east-1 && aws ec2 copy-image --name EXP-NIX-CTF --source-image-id ami-0bf7ac8fcd3597034 --source-region us-east-1 && aws ec2 copy-image --name EXP-WIN-CTF --source-image-id ami-0a07faed3e839833e --source-region us-east-1`
-
-
 
 **Important: Each command will output an _ImageId_.  YOUR ImageId is NOT the orginal ImageId. You need to copy these 4  NAMES & IMAGE IDS to a local text file and keep them for the deployment steps below.**
 
@@ -83,10 +78,10 @@ This solution is provided as a CloudFormation template in YAML format. The templ
 2. Go to the CloudFormation service
 3. Click Create Stack > With New Resources (standard)
 4. Give the stack a name and append today's date, Example 'pentestlab19991231' 
-5. For template source, https://20240311-drb-ctf.s3.amazonaws.com/EXP-CTF-v2.yml
+5. ( this i good untilEOD  20250731 For template source, https://20240311-drb-ctf.s3.us-east-1.amazonaws.com/CAP-flag-20241016v1.yml
    _This may be turned off until class time_
 7. For step 2 fill in the parameters (see reference below)
-8. For step 3 it is not nessessary to Configure stack options (Next)
+8. For step 3 it is not necessary to Configure stack options (Next)
 9. For step 4 scroll to bottom: you must CHECK I acknowledge that AWS CloudFormation might create IAM resources.
 10. Create stack
 
