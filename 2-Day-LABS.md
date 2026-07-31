@@ -48,12 +48,13 @@ To be clear you only have permission to do these actions and no more. Do not do 
 ## 06 Hack 
 * Rerun nmap in metasploit
 * Using Metasploit and Nmap together as a scanner
-
+(thanks Jorge)
 * IN KALI
 * 	@ $
 * 		bash
 * this is an insecure shortcut for production systems
 * 		sudo -i
+*               msfdb init 
 * 	@ root
 * 		msfconsole
 * 	@ msf6>
